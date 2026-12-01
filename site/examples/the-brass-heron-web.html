@@ -21,7 +21,7 @@ body{background:var(--paper);color:var(--ink);-webkit-print-color-adjust:exact;p
 .item-name{flex:0 1 auto;font-size:1em}
 .leader{flex:1 1 1em;min-width:1em;height:0}
 .price{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}
-.marks{white-space:nowrap}
+.marks,.name-end{white-space:nowrap}
 .diet{display:inline-block;font-size:.6em;line-height:1.35;letter-spacing:.04em;margin-left:.4em;vertical-align:.2em;font-style:normal}
 abbr.diet{text-decoration:none;cursor:help}
 .diet-spicy svg{width:1.5em;height:1.5em;vertical-align:-.35em}
@@ -51,6 +51,7 @@ body.print{background:#6f6d68}
 .flow>.sections{flex:1 0 auto}
 .cols-2 .print-sections{column-count:2;column-gap:var(--col-gap,9mm)}
 .cols-1 .print-sections{display:flex;flex-direction:column;justify-content:center}
+.pages-2.cols-1 .print-sections{justify-content:space-evenly}
 .print .section-head{break-inside:avoid;break-after:avoid}
 .print .item{break-inside:avoid}
 .print .colophon{margin-top:1em;break-inside:avoid}
@@ -97,8 +98,11 @@ body.web{font-size:16px;min-height:100vh}
 .theme-deco .section-alt,.theme-deco .section-note{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--muted);font-size:1.05em}
 .theme-deco .item{margin:.75em 0}
 .theme-deco .item-name{font-weight:600;font-size:.96em;letter-spacing:.14em;text-transform:uppercase}
-.theme-deco.cols-2 .item-name{font-size:.88em;letter-spacing:.08em}
+.theme-deco.cols-2 .item-name{font-size:.86em;letter-spacing:.06em}
+.theme-deco.cols-2 .item-head{gap:.4em}
+.theme-deco.cols-2 .diet{margin-left:.3em}
 .theme-deco .leader{min-width:1.6em}
+.theme-deco.cols-2 .leader{min-width:.8em}
 .theme-deco .item-alt{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--accent)}
 .theme-deco .leader{border-bottom:1px solid rgba(201,163,91,.35);transform:translateY(-.3em)}
 .theme-deco .price,.theme-deco .v-price{font-weight:400;font-size:1em;letter-spacing:.06em;color:var(--accent)}
@@ -136,53 +140,53 @@ body.web{font-size:16px;min-height:100vh}
 <section class="section" id="s-1">
 <header class="section-head"><h2 class="section-title">House cocktails</h2></header>
 <article class="item special">
-<p class="badge">The signature</p><div class="item-head"><h3 class="item-name">Heron&#39;s Neck<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$17</span></div>
+<p class="badge">The signature</p><div class="item-head"><h3 class="item-name">Heron&#39;s Neck</h3><span class="leader" aria-hidden="true"></span><span class="price">$17</span></div>
 <p class="item-desc">London dry gin, fino sherry, pear, a drop of saline</p><p class="alg-line">Contains: sulphites</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Copper Lantern<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$16</span></div>
+<div class="item-head"><h3 class="item-name">Copper Lantern</h3><span class="leader" aria-hidden="true"></span><span class="price">$16</span></div>
 <p class="item-desc">Bourbon, roasted pineapple, allspice, lime</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Silk Stockings<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$17</span></div>
+<div class="item-head"><h3 class="item-name">Silk Stockings</h3><span class="leader" aria-hidden="true"></span><span class="price">$17</span></div>
 <p class="item-desc">Mezcal, cacao, cream, egg white, nutmeg</p><p class="alg-line">Contains: eggs, milk</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Night Ferry<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$18</span></div>
+<div class="item-head"><h3 class="item-name">Night Ferry</h3><span class="leader" aria-hidden="true"></span><span class="price">$18</span></div>
 <p class="item-desc">Aged rum, amaro, black walnut, orange oil</p><p class="alg-line">Contains: tree nuts</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Velvet Hour<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$16</span></div>
+<div class="item-head"><h3 class="item-name">Velvet Hour</h3><span class="leader" aria-hidden="true"></span><span class="price">$16</span></div>
 <p class="item-desc">Vodka, raspberry, rose vermouth, sparkling wine</p><p class="alg-line">Contains: sulphites</p>
 </article>
 </section>
 <section class="section" id="s-2">
 <header class="section-head"><h2 class="section-title">Classics, done right</h2></header>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Martini<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$16</span></div>
+<div class="item-head"><h3 class="item-name">Martini</h3><span class="leader" aria-hidden="true"></span><span class="price">$16</span></div>
 <p class="item-desc">Gin or vodka, dry vermouth, lemon twist or olive</p><p class="alg-line">Contains: sulphites</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Old Fashioned<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$16</span></div>
+<div class="item-head"><h3 class="item-name">Old Fashioned</h3><span class="leader" aria-hidden="true"></span><span class="price">$16</span></div>
 <p class="item-desc">Rye, demerara, Angostura and orange bitters</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Sazerac<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$18</span></div>
+<div class="item-head"><h3 class="item-name">Sazerac</h3><span class="leader" aria-hidden="true"></span><span class="price">$18</span></div>
 <p class="item-desc">Cognac and rye, Peychaud&#39;s, absinthe rinse</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Clover Club<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$15</span></div>
+<div class="item-head"><h3 class="item-name">Clover Club</h3><span class="leader" aria-hidden="true"></span><span class="price">$15</span></div>
 <p class="item-desc">Gin, raspberry, lemon, egg white</p><p class="alg-line">Contains: eggs</p>
 </article>
 </section>
 <section class="section" id="s-3">
 <header class="section-head"><h2 class="section-title">Zero proof</h2></header>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Garden Telegram<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$11</span></div>
+<div class="item-head"><h3 class="item-name">Garden <span class="name-end">Telegram<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$11</span></div>
 <p class="item-desc">Cucumber, verjus, dill, tonic</p><p class="alg-line">Contains: sulphites</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Smoke Signal<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$11</span></div>
+<div class="item-head"><h3 class="item-name">Smoke Signal</h3><span class="leader" aria-hidden="true"></span><span class="price">$11</span></div>
 <p class="item-desc">Lapsang tea, grapefruit, honey, soda</p>
 </article>
 </section>
@@ -193,15 +197,15 @@ body.web{font-size:16px;min-height:100vh}
 <p class="item-desc">Anchovy, guindilla pepper, olive, on a pick</p><p class="alg-line">Contains: fish</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Deviled eggs<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$9</span></div>
+<div class="item-head"><h3 class="item-name">Deviled <span class="name-end">eggs<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$9</span></div>
 <p class="item-desc">Smoked paprika, crispy shallot</p><p class="alg-line">Contains: eggs, mustard</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Caviar service<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">Market price</span></div>
+<div class="item-head"><h3 class="item-name">Caviar service</h3><span class="leader" aria-hidden="true"></span><span class="price">Market price</span></div>
 <p class="item-desc">Kaluga caviar, blinis, crème fraîche</p><p class="alg-line">Contains: gluten, eggs, fish, milk</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Spiced nuts<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$7</span></div>
+<div class="item-head"><h3 class="item-name">Spiced <span class="name-end">nuts<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$7</span></div>
 <p class="item-desc">Cashew, almond, pecan, rosemary</p><p class="alg-line">Contains: tree nuts</p>
 </article>
 </section>

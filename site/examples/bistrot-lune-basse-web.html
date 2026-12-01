@@ -21,7 +21,7 @@ body{background:var(--paper);color:var(--ink);-webkit-print-color-adjust:exact;p
 .item-name{flex:0 1 auto;font-size:1em}
 .leader{flex:1 1 1em;min-width:1em;height:0}
 .price{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}
-.marks{white-space:nowrap}
+.marks,.name-end{white-space:nowrap}
 .diet{display:inline-block;font-size:.6em;line-height:1.35;letter-spacing:.04em;margin-left:.4em;vertical-align:.2em;font-style:normal}
 abbr.diet{text-decoration:none;cursor:help}
 .diet-spicy svg{width:1.5em;height:1.5em;vertical-align:-.35em}
@@ -51,6 +51,7 @@ body.print{background:#6f6d68}
 .flow>.sections{flex:1 0 auto}
 .cols-2 .print-sections{column-count:2;column-gap:var(--col-gap,9mm)}
 .cols-1 .print-sections{display:flex;flex-direction:column;justify-content:center}
+.pages-2.cols-1 .print-sections{justify-content:space-evenly}
 .print .section-head{break-inside:avoid;break-after:avoid}
 .print .item{break-inside:avoid}
 .print .colophon{margin-top:1em;break-inside:avoid}
@@ -134,38 +135,38 @@ body.web{font-size:16px;min-height:100vh}
 <p class="item-desc">Warm Comté choux puffs, four pieces</p><p class="alg-line">Contains: gluten, eggs, milk</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Leeks vinaigrette<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">11 €</span></div>
+<div class="item-head"><h3 class="item-name">Leeks <span class="name-end">vinaigrette<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">11 €</span></div>
 <p class="item-desc">Soft-boiled egg, hazelnuts, chives</p><p class="alg-line">Contains: eggs, tree nuts, mustard</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Pâté en croûte<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">14 €</span></div>
+<div class="item-head"><h3 class="item-name">Pâté en croûte</h3><span class="leader" aria-hidden="true"></span><span class="price">14 €</span></div>
 <p class="item-desc">Pork, duck and pistachio, cornichons</p><p class="alg-line">Contains: gluten, eggs, tree nuts, sulphites</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Six oysters<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">19 €</span></div>
+<div class="item-head"><h3 class="item-name">Six oysters</h3><span class="leader" aria-hidden="true"></span><span class="price">19 €</span></div>
 <p class="item-desc">Marennes-Oléron no. 3, shallot vinegar</p><p class="alg-line">Contains: sulphites, molluscs</p>
 </article>
 </section>
 <section class="section" id="s-2">
 <header class="section-head"><h2 class="section-title">Mains</h2></header>
 <article class="item special">
-<p class="badge">Tonight only</p><div class="item-head"><h3 class="item-name">Quenelle de brochet<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">24 €</span></div>
+<p class="badge">Tonight only</p><div class="item-head"><h3 class="item-name">Quenelle de brochet</h3><span class="leader" aria-hidden="true"></span><span class="price">24 €</span></div>
 <p class="item-desc">Pike dumpling baked in Nantua sauce</p><p class="alg-line">Contains: gluten, crustaceans, eggs, fish, milk</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Steak frites<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">27 €</span></div>
+<div class="item-head"><h3 class="item-name">Steak <span class="name-end">frites<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">27 €</span></div>
 <p class="item-desc">Hanger steak, shallot butter, hand-cut fries</p><p class="alg-line">Contains: milk</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Roast hake<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">25 €</span></div>
+<div class="item-head"><h3 class="item-name">Roast <span class="name-end">hake<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">25 €</span></div>
 <p class="item-desc">Beurre blanc, spinach, crushed potatoes</p><p class="alg-line">Contains: fish, milk, sulphites</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Lentilles du Puy<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">19 €</span></div>
+<div class="item-head"><h3 class="item-name">Lentilles du <span class="name-end">Puy<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">19 €</span></div>
 <p class="item-desc">Braised lentils, roast carrots, salsa verde</p><p class="alg-line">Contains: celery, mustard</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Duck leg confit<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">26 €</span></div>
+<div class="item-head"><h3 class="item-name">Duck leg <span class="name-end">confit<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">26 €</span></div>
 <p class="item-desc">Sarladaise potatoes, frisée, walnut dressing</p><p class="alg-line">Contains: tree nuts, mustard</p>
 </article>
 </section>
@@ -176,37 +177,37 @@ body.web{font-size:16px;min-height:100vh}
 <p class="item-desc">Baked in its crock, toasted country bread</p><p class="alg-line">Contains: gluten, milk</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Three cheeses<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">14 €</span></div>
+<div class="item-head"><h3 class="item-name">Three <span class="name-end">cheeses<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">14 €</span></div>
 <p class="item-desc">From Mons, the affineur&#39;s choice</p><p class="alg-line">Contains: milk</p>
 </article>
 </section>
 <section class="section" id="s-4">
 <header class="section-head"><h2 class="section-title">Desserts</h2></header>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Tarte aux pralines roses<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">10 €</span></div>
+<div class="item-head"><h3 class="item-name">Tarte aux pralines roses</h3><span class="leader" aria-hidden="true"></span><span class="price">10 €</span></div>
 <p class="item-desc">Lyon&#39;s pink praline tart, crème fraîche</p><p class="alg-line">Contains: gluten, eggs, milk, tree nuts</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Mousse au chocolat<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9 €</span></div>
+<div class="item-head"><h3 class="item-name">Mousse au <span class="name-end">chocolat<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9 €</span></div>
 <p class="item-desc">Served from the bowl, as much as you like</p><p class="alg-line">Contains: eggs, milk</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Poached pear<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9 €</span></div>
+<div class="item-head"><h3 class="item-name">Poached <span class="name-end">pear<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9 €</span></div>
 <p class="item-desc">Red wine, cinnamon, sorbet</p><p class="alg-line">Contains: sulphites</p>
 </article>
 </section>
 <section class="section" id="s-5">
 <header class="section-head"><h2 class="section-title">Wine by the glass</h2><p class="section-note">12 cl glass or 50 cl pot lyonnais</p></header>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Beaujolais, Morgon 2023<span class="marks"></span></h3></div>
+<div class="item-head"><h3 class="item-name">Beaujolais, Morgon 2023</h3></div>
 <p class="variants"><span class="variant"><span class="v-label">Glass</span><span class="v-price">8 €</span></span><span class="variant"><span class="v-label">Pot</span><span class="v-price">29 €</span></span></p><p class="alg-line">Contains: sulphites</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Côtes du Rhône, Grenache 2022<span class="marks"></span></h3></div>
+<div class="item-head"><h3 class="item-name">Côtes du Rhône, Grenache 2022</h3></div>
 <p class="variants"><span class="variant"><span class="v-label">Glass</span><span class="v-price">7 €</span></span><span class="variant"><span class="v-label">Pot</span><span class="v-price">26 €</span></span></p><p class="alg-line">Contains: sulphites</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Mâcon-Villages, Chardonnay 2023<span class="marks"></span></h3></div>
+<div class="item-head"><h3 class="item-name">Mâcon-Villages, Chardonnay 2023</h3></div>
 <p class="variants"><span class="variant"><span class="v-label">Glass</span><span class="v-price">8 €</span></span><span class="variant"><span class="v-label">Pot</span><span class="v-price">30 €</span></span></p><p class="alg-line">Contains: sulphites</p>
 </article>
 </section>

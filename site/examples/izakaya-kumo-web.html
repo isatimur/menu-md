@@ -21,7 +21,7 @@ body{background:var(--paper);color:var(--ink);-webkit-print-color-adjust:exact;p
 .item-name{flex:0 1 auto;font-size:1em}
 .leader{flex:1 1 1em;min-width:1em;height:0}
 .price{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}
-.marks{white-space:nowrap}
+.marks,.name-end{white-space:nowrap}
 .diet{display:inline-block;font-size:.6em;line-height:1.35;letter-spacing:.04em;margin-left:.4em;vertical-align:.2em;font-style:normal}
 abbr.diet{text-decoration:none;cursor:help}
 .diet-spicy svg{width:1.5em;height:1.5em;vertical-align:-.35em}
@@ -51,6 +51,7 @@ body.print{background:#6f6d68}
 .flow>.sections{flex:1 0 auto}
 .cols-2 .print-sections{column-count:2;column-gap:var(--col-gap,9mm)}
 .cols-1 .print-sections{display:flex;flex-direction:column;justify-content:center}
+.pages-2.cols-1 .print-sections{justify-content:space-evenly}
 .print .section-head{break-inside:avoid;break-after:avoid}
 .print .item{break-inside:avoid}
 .print .colophon{margin-top:1em;break-inside:avoid}
@@ -142,22 +143,22 @@ html[data-lang="en"] [data-l]:not([data-l="en"]),html[data-lang="pt"] [data-l]:n
 <p class="item-desc"><span data-l="en">Cucumber and wakame in sweet vinegar</span><span data-l="pt">Pepino e wakame em vinagre doce</span></p><p class="alg-line"><span data-l="en">Contains: sesame</span><span data-l="pt">Contém: sésamo</span></p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name"><span data-l="en">Tuna tataki</span><span data-l="pt">Tataki de atum</span><span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">13,50 €</span></div>
+<div class="item-head"><h3 class="item-name"><span data-l="en">Tuna tataki</span><span data-l="pt">Tataki de atum</span></h3><span class="leader" aria-hidden="true"></span><span class="price">13,50 €</span></div>
 <p class="item-desc"><span data-l="en">Seared Azores tuna, ponzu, crispy garlic</span><span data-l="pt">Atum dos Açores selado, ponzu, alho crocante</span></p><p class="alg-line"><span data-l="en">Contains: gluten, fish, soy</span><span data-l="pt">Contém: glúten, peixe, soja</span></p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Agedashi tofu<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">7,00 €</span></div>
+<div class="item-head"><h3 class="item-name">Agedashi tofu</h3><span class="leader" aria-hidden="true"></span><span class="price">7,00 €</span></div>
 <p class="item-desc"><span data-l="en">Fried tofu in warm dashi, grated daikon</span><span data-l="pt">Tofu frito em dashi quente, daikon ralado</span></p><p class="alg-line"><span data-l="en">Contains: gluten, fish, soy</span><span data-l="pt">Contém: glúten, peixe, soja</span></p>
 </article>
 </section>
 <section class="section" id="s-2">
 <header class="section-head"><h2 class="section-title"><span data-l="en">Kushiyaki</span><span data-l="pt">Kushiyaki</span></h2><p class="section-note"><span data-l="en">Grilled over binchotan charcoal, two skewers</span><span data-l="pt">Grelhado em carvão binchotan, duas espetadas</span></p></header>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Negima<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">6,00 €</span></div>
+<div class="item-head"><h3 class="item-name">Negima</h3><span class="leader" aria-hidden="true"></span><span class="price">6,00 €</span></div>
 <p class="item-desc"><span data-l="en">Chicken thigh and leek, tare</span><span data-l="pt">Coxa de frango e alho-francês, tare</span></p><p class="alg-line"><span data-l="en">Contains: gluten, soy</span><span data-l="pt">Contém: glúten, soja</span></p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Tsukune<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">6,50 €</span></div>
+<div class="item-head"><h3 class="item-name">Tsukune</h3><span class="leader" aria-hidden="true"></span><span class="price">6,50 €</span></div>
 <p class="item-desc"><span data-l="en">Chicken meatball, egg yolk to dip</span><span data-l="pt">Almôndega de frango, gema para molhar</span></p><p class="alg-line"><span data-l="en">Contains: gluten, eggs, soy</span><span data-l="pt">Contém: glúten, ovos, soja</span></p>
 </article>
 <article class="item special">
@@ -176,15 +177,15 @@ html[data-lang="en"] [data-l]:not([data-l="en"]),html[data-lang="pt"] [data-l]:n
 <section class="section" id="s-3">
 <header class="section-head"><h2 class="section-title"><span data-l="en">Fried</span><span data-l="pt">Fritos</span></h2></header>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Karaage<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9,00 €</span></div>
+<div class="item-head"><h3 class="item-name">Karaage</h3><span class="leader" aria-hidden="true"></span><span class="price">9,00 €</span></div>
 <p class="item-desc"><span data-l="en">Ginger and soy fried chicken, kewpie mayo</span><span data-l="pt">Frango frito com gengibre e soja, maionese kewpie</span></p><p class="alg-line"><span data-l="en">Contains: gluten, eggs, soy, mustard</span><span data-l="pt">Contém: glúten, ovos, soja, mostarda</span></p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name"><span data-l="en">Vegetable tempura</span><span data-l="pt">Tempura de legumes</span><span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">8,50 €</span></div>
+<div class="item-head"><h3 class="item-name"><span data-l="en">Vegetable tempura</span><span data-l="pt">Tempura de legumes</span></h3><span class="leader" aria-hidden="true"></span><span class="price">8,50 €</span></div>
 <p class="item-desc"><span data-l="en">Seasonal vegetables, tentsuyu</span><span data-l="pt">Legumes da época, tentsuyu</span></p><p class="alg-line"><span data-l="en">Contains: gluten, fish, soy</span><span data-l="pt">Contém: glúten, peixe, soja</span></p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name"><span data-l="en">Squid karaage</span><span data-l="pt">Lulas karaage</span><span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">10,00 €</span></div>
+<div class="item-head"><h3 class="item-name"><span data-l="en">Squid karaage</span><span data-l="pt">Lulas karaage</span></h3><span class="leader" aria-hidden="true"></span><span class="price">10,00 €</span></div>
 <p class="item-desc"><span data-l="en">Lemon, sea salt</span><span data-l="pt">Limão, flor de sal</span></p><p class="alg-line"><span data-l="en">Contains: gluten, molluscs</span><span data-l="pt">Contém: glúten, moluscos</span></p>
 </article>
 </section>
@@ -195,30 +196,30 @@ html[data-lang="en"] [data-l]:not([data-l="en"]),html[data-lang="pt"] [data-l]:n
 <p class="item-desc"><span data-l="en">Salmon or umeboshi plum, nori</span><span data-l="pt">Salmão ou ameixa umeboshi, nori</span></p><p class="alg-line"><span data-l="en">Contains: fish</span><span data-l="pt">Contém: peixe</span></p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Yaki udon<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">12,00 €</span></div>
+<div class="item-head"><h3 class="item-name">Yaki udon</h3><span class="leader" aria-hidden="true"></span><span class="price">12,00 €</span></div>
 <p class="item-desc"><span data-l="en">Stir-fried udon, cabbage, pork, katsuobushi</span><span data-l="pt">Udon salteado, couve, porco, katsuobushi</span></p><p class="alg-line"><span data-l="en">Contains: gluten, fish, soy</span><span data-l="pt">Contém: glúten, peixe, soja</span></p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Ochazuke<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9,00 €</span></div>
+<div class="item-head"><h3 class="item-name">Ochazuke</h3><span class="leader" aria-hidden="true"></span><span class="price">9,00 €</span></div>
 <p class="item-desc"><span data-l="en">Rice in green tea broth, salmon, wasabi</span><span data-l="pt">Arroz em caldo de chá verde, salmão, wasabi</span></p><p class="alg-line"><span data-l="en">Contains: fish, sesame</span><span data-l="pt">Contém: peixe, sésamo</span></p>
 </article>
 </section>
 <section class="section" id="s-5">
 <header class="section-head"><h2 class="section-title"><span data-l="en">Sake &amp; drinks</span><span data-l="pt">Saqué e bebidas</span></h2></header>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Junmai, Hakkaisan<span class="marks"></span></h3></div>
+<div class="item-head"><h3 class="item-name">Junmai, Hakkaisan</h3></div>
 <p class="item-desc"><span data-l="en">Dry and clean, served warm or cold</span><span data-l="pt">Seco e limpo, quente ou frio</span></p><p class="variants"><span class="variant"><span class="v-label"><span data-l="en">Glass</span><span data-l="pt">Copo</span></span><span class="v-price">7,00 €</span></span><span class="variant"><span class="v-label">Tokkuri</span><span class="v-price">18,00 €</span></span></p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Highball<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9,00 €</span></div>
+<div class="item-head"><h3 class="item-name">Highball</h3><span class="leader" aria-hidden="true"></span><span class="price">9,00 €</span></div>
 <p class="item-desc"><span data-l="en">Japanese whisky, soda, lemon peel</span><span data-l="pt">Whisky japonês, soda, casca de limão</span></p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Umeshu<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">6,50 €</span></div>
+<div class="item-head"><h3 class="item-name">Umeshu</h3><span class="leader" aria-hidden="true"></span><span class="price">6,50 €</span></div>
 <p class="item-desc"><span data-l="en">Plum liqueur on the rocks</span><span data-l="pt">Licor de ameixa com gelo</span></p><p class="alg-line"><span data-l="en">Contains: sulphites</span><span data-l="pt">Contém: sulfitos</span></p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name"><span data-l="en">Draft beer</span><span data-l="pt">Imperial</span><span class="marks"></span></h3></div>
+<div class="item-head"><h3 class="item-name"><span data-l="en">Draft beer</span><span data-l="pt">Imperial</span></h3></div>
 <p class="variants"><span class="variant"><span class="v-label">30 cl</span><span class="v-price">3,50 €</span></span><span class="variant"><span class="v-label">50 cl</span><span class="v-price">5,00 €</span></span></p><p class="alg-line"><span data-l="en">Contains: gluten</span><span data-l="pt">Contém: glúten</span></p>
 </article>
 </section>

@@ -26,16 +26,31 @@ for (const { file, menu } of examples()) {
           assert.ok(!html.includes('@page'));
         }
         const lang = menu.languages[0];
+        // The renderer wraps the last word of a name in a span; compare text only.
+        const text = html.replace(/<[^>]+>/g, '');
         for (const section of menu.sections) {
           for (const item of section.items) {
             const name = resolveText(item.name, lang).replace(/&/g, '&amp;').replace(/'/g, '&#39;');
-            assert.ok(html.includes(name), `missing item ${name}`);
+            assert.ok(text.includes(name), `missing item ${name}`);
           }
         }
       });
     }
   }
 }
+
+test('dietary marks stay on the line of the last word of the name', () => {
+  const m = tiny();
+  m.sections[0].items[0] = { name: 'Mousse au chocolat', price: 9, dietary: ['vegetarian'], allergens: ['eggs'] };
+  const html = renderMenu(m, { format: 'print' });
+  assert.match(html, /Mousse au <span class="name-end">chocolat<span class="marks"><abbr class="diet diet-vegetarian"/);
+});
+
+test('each print sheet carries its own text scale, within 10% of the smallest', () => {
+  const html = renderMenu(tiny({ layout: { pages: 2 } }), { format: 'print' });
+  assert.ok(html.includes('pages-2'));
+  assert.ok(html.includes('MAX_SPREAD=1.1'));
+});
 
 test('allergen legend lists only the allergens the menu uses, in legal order', () => {
   const html = renderMenu(tiny(), { theme: 'chalk' });

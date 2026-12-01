@@ -1,0 +1,48 @@
+<!doctype html>
+<!-- Source of site/og.png, the 1280x640 social preview. Render: node scripts/og/render-og.mjs -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Libre+Franklin:wght@400;500&family=Courier+Prime:wght@400;700&display=swap">
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    width: 1280px; height: 640px; overflow: hidden; position: relative;
+    background: radial-gradient(70% 80% at 78% 100%, #2a2621 0%, rgba(19,18,17,0) 70%), #131211;
+    color: #f0ece4; font-family: "Libre Franklin", Arial, sans-serif;
+  }
+  .copy { position: absolute; left: 72px; top: 72px; width: 560px; }
+  .ticket { display: flex; align-items: baseline; gap: 12px; font: 400 18px/1 "Courier Prime", monospace; color: #a8a296; }
+  .ticket .dots { flex: 1; border-bottom: 2px dotted currentColor; opacity: .5; transform: translateY(-4px); }
+  .mark { margin-top: 44px; font: 400 104px/1 "Gloock", Georgia, serif; letter-spacing: -.02em; }
+  .mark span { color: #e2462f; }
+  .lede { margin-top: 28px; font: 400 32px/1.25 "Gloock", Georgia, serif; color: #f0ece4; }
+  .sub { margin-top: 26px; font: 400 21px/1.45 "Libre Franklin", Arial, sans-serif; color: #cfc9bd; }
+  .foot { position: absolute; left: 72px; bottom: 56px; font: 700 17px/1 "Courier Prime", monospace; letter-spacing: .08em; text-transform: uppercase; color: #8f897e; }
+  .foot b { color: #e2462f; }
+  .shot { position: absolute; width: 300px; box-shadow: 0 30px 60px rgba(0,0,0,.6), 0 2px 6px rgba(0,0,0,.4); }
+  .shot img { display: block; width: 100%; }
+  .a { left: 650px; top: 120px; transform: rotate(-7deg); }
+  .b { left: 860px; top: 52px; transform: rotate(2deg); z-index: 2; }
+  .phone {
+    position: absolute; left: 1065px; top: 250px; z-index: 3; width: 175px; height: 350px;
+    border: 8px solid #050505; border-radius: 28px; overflow: hidden; background: #050505;
+    box-shadow: 0 30px 60px rgba(0,0,0,.6), 0 0 0 1px #3a3833;
+  }
+  .phone img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+</style>
+</head>
+<body>
+  <div class="copy">
+    <p class="ticket"><span>No. 001</span><span class="dots"></span><span>An agent skill</span></p>
+    <h1 class="mark" style="margin-bottom:0">menu<span>.md</span></h1>
+    <p class="lede">Rough notes in. A menu you can print and a menu for phones out.</p>
+    <p class="sub">Five themes, the 14 EU allergens, any currency.</p>
+  </div>
+  <p class="foot" style="margin:0">github.com/isatimur/<b>menu-md</b></p>
+  <div class="shot a"><img src="../../site/shots/bistrot-lune-basse-print.jpg" alt=""></div>
+  <div class="shot b"><img src="../../site/shots/izakaya-kumo-print.jpg" alt=""></div>
+  <div class="phone"><img src="../../site/shots/izakaya-kumo-web.jpg" alt=""></div>
+</body>
+</html>

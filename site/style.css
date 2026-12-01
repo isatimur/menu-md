@@ -32,7 +32,7 @@ ol, ul { list-style: none; }
 .top-row { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 64px; }
 .wordmark { font: 400 26px/1 var(--display); text-decoration: none; letter-spacing: -.01em; }
 .wordmark span { color: var(--red); }
-.top-nav { display: flex; gap: 26px; font: 700 13px/1 var(--mono); text-transform: uppercase; letter-spacing: .08em; }
+.top-nav { display: flex; align-items: center; gap: 26px; font: 700 13px/1 var(--mono); text-transform: uppercase; letter-spacing: .08em; }
 .top-nav a { text-decoration: none; opacity: .82; }
 .top-nav a:hover, .top-nav a:focus-visible { opacity: 1; color: #fff; }
 .top-nav .gh { opacity: 1; border: 1px solid #4a4741; padding: 8px 12px; border-radius: 2px; }
@@ -80,7 +80,7 @@ ol, ul { list-style: none; }
 }
 .phone img { object-fit: cover; object-position: top; height: 100%; }
 .shot:hover, .shot:focus-visible { transform: rotate(0deg) translateY(-8px); z-index: 4; }
-.caption { margin-top: 28px; font: 400 14px/1.4 var(--mono); color: #8f897e; text-align: center; }
+.caption { margin-top: 28px; font: 400 14px/1.4 var(--mono); color: #9b958a; text-align: center; text-wrap: balance; }
 
 /* Section shared */
 section h2 { font: 400 clamp(34px, 4vw, 52px)/1.05 var(--display); letter-spacing: -.01em; }
@@ -156,6 +156,17 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--red); outline-o
   .phone { left: calc(50% + 230px); width: 190px; height: 380px; top: 210px; }
 }
 
+/* Tablet: keep every menu on the table inside the viewport. */
+@media (max-width: 960px) {
+  .table { height: 500px; }
+  .shot { width: 260px; }
+  .shot-a { left: calc(50% - 330px); top: 50px; }
+  .shot-b { left: calc(50% - 140px); top: 0; }
+  .shot-c { display: none; }
+  .phone { left: calc(50% + 160px); width: 170px; height: 340px; top: 150px; }
+  .theme-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
 @media (max-width: 760px) {
   body { font-size: 16px; }
   .wrap { width: calc(100% - 36px); }
@@ -183,6 +194,14 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--red); outline-o
   .example-list li { grid-template-columns: 88px 1fr; gap: 16px; }
   .foot-row { grid-template-columns: 1fr; gap: 12px; }
 }
+
+/* 404 page */
+.page-404 { display: flex; flex-direction: column; min-height: 100vh; background: var(--night); }
+.page-404 main { flex: 1; }
+.lost { padding: 96px 0 120px; }
+.lost .ticket-line { color: #a8a296; }
+.lost h1 { font: 400 clamp(40px, 6vw, 76px)/1.02 var(--display); letter-spacing: -.015em; max-width: 12em; text-wrap: balance; }
+.lost .lede { max-width: 520px; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

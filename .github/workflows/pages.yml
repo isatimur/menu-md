@@ -31,3 +31,24 @@ jobs:
           path: site
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  smoke:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: The live site answers 200 and names the project
+        env:
+          URL: https://isatimur.github.io/menu-md/
+        run: |
+          # The CDN can take a moment to serve the new deploy. Try for up to 2 minutes.
+          for i in $(seq 1 12); do
+            code=$(curl -sS -o page.html -w '%{http_code}' "$URL" || echo 000)
+            if [ "$code" = 200 ] && grep -q 'menu-md' page.html; then
+              echo "ok $URL ($code)"
+              exit 0
+            fi
+            echo "try $i: HTTP $code"
+            sleep 10
+          done
+          echo "::error::$URL did not return 200 with the project name"
+          exit 1

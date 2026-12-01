@@ -21,7 +21,7 @@ body{background:var(--paper);color:var(--ink);-webkit-print-color-adjust:exact;p
 .item-name{flex:0 1 auto;font-size:1em}
 .leader{flex:1 1 1em;min-width:1em;height:0}
 .price{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}
-.marks{white-space:nowrap}
+.marks,.name-end{white-space:nowrap}
 .diet{display:inline-block;font-size:.6em;line-height:1.35;letter-spacing:.04em;margin-left:.4em;vertical-align:.2em;font-style:normal}
 abbr.diet{text-decoration:none;cursor:help}
 .diet-spicy svg{width:1.5em;height:1.5em;vertical-align:-.35em}
@@ -51,6 +51,7 @@ body.print{background:#6f6d68}
 .flow>.sections{flex:1 0 auto}
 .cols-2 .print-sections{column-count:2;column-gap:var(--col-gap,9mm)}
 .cols-1 .print-sections{display:flex;flex-direction:column;justify-content:center}
+.pages-2.cols-1 .print-sections{justify-content:space-evenly}
 .print .section-head{break-inside:avoid;break-after:avoid}
 .print .item{break-inside:avoid}
 .print .colophon{margin-top:1em;break-inside:avoid}
@@ -132,7 +133,7 @@ body.web{font-size:16px;min-height:100vh}
 <section class="section" id="s-1">
 <header class="section-head"><h2 class="section-title">Antipasti</h2></header>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Gnocco fritto<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£9.50</span></div>
+<div class="item-head"><h3 class="item-name">Gnocco fritto</h3><span class="leader" aria-hidden="true"></span><span class="price">£9.50</span></div>
 <p class="item-desc">Fried dough pillows, mortadella, stracchino</p><p class="alg-line">Contains: gluten, milk</p>
 </article>
 <article class="item">
@@ -140,79 +141,79 @@ body.web{font-size:16px;min-height:100vh}
 <p class="item-desc">Roast datterini tomatoes, basil oil, sourdough</p><p class="alg-line">Contains: gluten, milk</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Olive all&#39;ascolana<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£7.50</span></div>
+<div class="item-head"><h3 class="item-name">Olive all&#39;ascolana</h3><span class="leader" aria-hidden="true"></span><span class="price">£7.50</span></div>
 <p class="item-desc">Stuffed green olives, breaded and fried</p><p class="alg-line">Contains: gluten, eggs, milk</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Carpaccio di manzo<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£13.50</span></div>
+<div class="item-head"><h3 class="item-name">Carpaccio di <span class="name-end">manzo<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£13.50</span></div>
 <p class="item-desc">Rocket, Parmigiano Reggiano, lemon</p><p class="alg-line">Contains: milk</p>
 </article>
 </section>
 <section class="section" id="s-2">
 <header class="section-head"><h2 class="section-title">Primi</h2><p class="section-note">Pasta rolled by hand every morning</p></header>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Tagliatelle al ragù<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£16.00</span></div>
+<div class="item-head"><h3 class="item-name">Tagliatelle al ragù</h3><span class="leader" aria-hidden="true"></span><span class="price">£16.00</span></div>
 <p class="item-desc">Slow-cooked beef and pork ragù, as in Bologna</p><p class="alg-line">Contains: gluten, eggs, milk, celery</p>
 </article>
 <article class="item special">
-<p class="badge">Nonna&#39;s Sunday dish</p><div class="item-head"><h3 class="item-name">Tortellini in brodo<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£17.50</span></div>
+<p class="badge">Nonna&#39;s Sunday dish</p><div class="item-head"><h3 class="item-name">Tortellini in brodo</h3><span class="leader" aria-hidden="true"></span><span class="price">£17.50</span></div>
 <p class="item-desc">Pork and prosciutto tortellini in capon broth</p><p class="alg-line">Contains: gluten, eggs, milk, celery</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Cappelletti di zucca<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£15.50</span></div>
+<div class="item-head"><h3 class="item-name">Cappelletti di <span class="name-end">zucca<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£15.50</span></div>
 <p class="item-desc">Pumpkin and amaretti, sage butter, Parmigiano</p><p class="alg-line">Contains: gluten, eggs, milk, tree nuts</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Vincisgrassi<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£17.00</span></div>
+<div class="item-head"><h3 class="item-name">Vincisgrassi</h3><span class="leader" aria-hidden="true"></span><span class="price">£17.00</span></div>
 <p class="item-desc">Baked lasagne from the Marche, chicken livers, béchamel</p><p class="alg-line">Contains: gluten, eggs, milk, celery</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Spaghetti alle vongole<span class="marks"><span class="diet diet-spicy" title="Spicy" role="img" aria-label="Spicy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.2c.5-.4 1.3-.2 1.5.4.2.5 0 1-.4 1.3.9.4 1.6 1.2 1.9 2.2.5 1.7-.2 3.6-1.2 5.5-2.4 4.7-6.9 9-12.1 9.9-1.3.2-2.6-.3-3-1.3-.3-.7 0-1.4.7-1.8 3.4-1.9 5.5-4.7 7-7.7.8-1.6 1.8-3.6 3.6-4.3.6-.3 1.2-.4 1.8-.3-.2-1.3.2-3.1.2-3.9z"/></svg></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£19.00</span></div>
+<div class="item-head"><h3 class="item-name">Spaghetti alle <span class="name-end">vongole<span class="marks"><span class="diet diet-spicy" title="Spicy" role="img" aria-label="Spicy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.2c.5-.4 1.3-.2 1.5.4.2.5 0 1-.4 1.3.9.4 1.6 1.2 1.9 2.2.5 1.7-.2 3.6-1.2 5.5-2.4 4.7-6.9 9-12.1 9.9-1.3.2-2.6-.3-3-1.3-.3-.7 0-1.4.7-1.8 3.4-1.9 5.5-4.7 7-7.7.8-1.6 1.8-3.6 3.6-4.3.6-.3 1.2-.4 1.8-.3-.2-1.3.2-3.1.2-3.9z"/></svg></span></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£19.00</span></div>
 <p class="item-desc">Palourde clams, garlic, chilli, white wine</p><p class="alg-line">Contains: gluten, sulphites, molluscs</p>
 </article>
 </section>
 <section class="section" id="s-3">
 <header class="section-head"><h2 class="section-title">Secondi</h2></header>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Brodetto all&#39;anconetana<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£26.00</span></div>
+<div class="item-head"><h3 class="item-name">Brodetto all&#39;anconetana</h3><span class="leader" aria-hidden="true"></span><span class="price">£26.00</span></div>
 <p class="item-desc">Adriatic fish stew, saffron, grilled bread</p><p class="alg-line">Contains: gluten, crustaceans, fish, celery, molluscs</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Cotoletta alla bolognese<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£24.00</span></div>
+<div class="item-head"><h3 class="item-name">Cotoletta alla bolognese</h3><span class="leader" aria-hidden="true"></span><span class="price">£24.00</span></div>
 <p class="item-desc">Veal cutlet, prosciutto, Parmigiano, brown butter</p><p class="alg-line">Contains: gluten, eggs, milk</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Pollo alla cacciatora<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£21.00</span></div>
+<div class="item-head"><h3 class="item-name">Pollo alla <span class="name-end">cacciatora<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£21.00</span></div>
 <p class="item-desc">Free-range chicken, rosemary, olives, tomato</p><p class="alg-line">Contains: celery, sulphites</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Melanzane alla parmigiana<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£18.00</span></div>
+<div class="item-head"><h3 class="item-name">Melanzane alla <span class="name-end">parmigiana<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£18.00</span></div>
 <p class="item-desc">Layered aubergine, tomato, mozzarella, basil</p><p class="alg-line">Contains: milk</p>
 </article>
 </section>
 <section class="section" id="s-4">
 <header class="section-head"><h2 class="section-title">Contorni</h2></header>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Patate al forno<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£5.50</span></div>
+<div class="item-head"><h3 class="item-name">Patate al <span class="name-end">forno<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£5.50</span></div>
 <p class="item-desc">Rosemary roast potatoes</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Cicoria ripassata<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><span class="diet diet-spicy" title="Spicy" role="img" aria-label="Spicy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.2c.5-.4 1.3-.2 1.5.4.2.5 0 1-.4 1.3.9.4 1.6 1.2 1.9 2.2.5 1.7-.2 3.6-1.2 5.5-2.4 4.7-6.9 9-12.1 9.9-1.3.2-2.6-.3-3-1.3-.3-.7 0-1.4.7-1.8 3.4-1.9 5.5-4.7 7-7.7.8-1.6 1.8-3.6 3.6-4.3.6-.3 1.2-.4 1.8-.3-.2-1.3.2-3.1.2-3.9z"/></svg></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£6.00</span></div>
+<div class="item-head"><h3 class="item-name">Cicoria <span class="name-end">ripassata<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><span class="diet diet-spicy" title="Spicy" role="img" aria-label="Spicy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.2c.5-.4 1.3-.2 1.5.4.2.5 0 1-.4 1.3.9.4 1.6 1.2 1.9 2.2.5 1.7-.2 3.6-1.2 5.5-2.4 4.7-6.9 9-12.1 9.9-1.3.2-2.6-.3-3-1.3-.3-.7 0-1.4.7-1.8 3.4-1.9 5.5-4.7 7-7.7.8-1.6 1.8-3.6 3.6-4.3.6-.3 1.2-.4 1.8-.3-.2-1.3.2-3.1.2-3.9z"/></svg></span></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£6.00</span></div>
 <p class="item-desc">Wild chicory, garlic, chilli</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Insalata verde<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£5.00</span></div>
+<div class="item-head"><h3 class="item-name">Insalata <span class="name-end">verde<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£5.00</span></div>
 <p class="item-desc">Leaves, aged balsamic, olive oil</p><p class="alg-line">Contains: sulphites</p>
 </article>
 </section>
 <section class="section" id="s-5">
 <header class="section-head"><h2 class="section-title">Dolci</h2></header>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Tiramisù<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£8.00</span></div>
+<div class="item-head"><h3 class="item-name">Tiramisù</h3><span class="leader" aria-hidden="true"></span><span class="price">£8.00</span></div>
 <p class="item-desc">Made at noon, served until it is gone</p><p class="alg-line">Contains: gluten, eggs, milk</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Zuppa inglese<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£8.50</span></div>
+<div class="item-head"><h3 class="item-name">Zuppa inglese</h3><span class="leader" aria-hidden="true"></span><span class="price">£8.50</span></div>
 <p class="item-desc">Alchermes sponge, custard, chocolate</p><p class="alg-line">Contains: gluten, eggs, milk, sulphites</p>
 </article>
 <article class="item">
@@ -220,7 +221,7 @@ body.web{font-size:16px;min-height:100vh}
 <p class="item-desc">Fior di latte gelato, a shot of espresso</p><p class="alg-line">Contains: eggs, milk</p>
 </article>
 <article class="item">
-<div class="item-head"><h3 class="item-name">Vin santo e cantucci<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£9.50</span></div>
+<div class="item-head"><h3 class="item-name">Vin santo e cantucci</h3><span class="leader" aria-hidden="true"></span><span class="price">£9.50</span></div>
 <p class="item-desc">A glass of vin santo, almond biscuits to dip</p><p class="alg-line">Contains: gluten, eggs, tree nuts, sulphites</p>
 </article>
 </section>
