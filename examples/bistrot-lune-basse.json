@@ -1,0 +1,67 @@
+{
+  "$schema": "../schema/menu.schema.json",
+  "venue": {
+    "name": "Bistrot Lune Basse",
+    "kind": "Ce soir",
+    "tagline": "Market cooking, natural wine, a long zinc bar",
+    "address": "14 rue des Tanneurs, Lyon",
+    "phone": "+33 4 00 00 00 00",
+    "hours": "Tue–Sat, 18:30–23:00"
+  },
+  "currency": "EUR",
+  "locale": "fr-FR",
+  "languages": ["en"],
+  "theme": "chalk",
+  "url": "https://lune-basse.example/menu",
+  "qr": true,
+  "layout": { "columns": 2, "paper": "a4" },
+  "sections": [
+    {
+      "title": "To start",
+      "items": [
+        { "name": "Gougères", "description": "Warm Comté choux puffs, four pieces", "price": 7, "allergens": ["gluten", "eggs", "milk"], "dietary": ["vegetarian"] },
+        { "name": "Leeks vinaigrette", "description": "Soft-boiled egg, hazelnuts, chives", "price": 11, "allergens": ["eggs", "nuts", "mustard"], "dietary": ["vegetarian", "gluten-free"] },
+        { "name": "Pâté en croûte", "description": "Pork, duck and pistachio, cornichons", "price": 14, "allergens": ["gluten", "eggs", "nuts", "sulphites"] },
+        { "name": "Six oysters", "description": "Marennes-Oléron no. 3, shallot vinegar", "price": 19, "allergens": ["molluscs", "sulphites"] }
+      ]
+    },
+    {
+      "title": "Mains",
+      "items": [
+        { "name": "Quenelle de brochet", "description": "Pike dumpling baked in Nantua sauce", "price": 24, "allergens": ["fish", "crustaceans", "gluten", "eggs", "milk"], "special": true, "badge": "Tonight only" },
+        { "name": "Steak frites", "description": "Hanger steak, shallot butter, hand-cut fries", "price": 27, "allergens": ["milk"], "dietary": ["gluten-free"] },
+        { "name": "Roast hake", "description": "Beurre blanc, spinach, crushed potatoes", "price": 25, "allergens": ["fish", "milk", "sulphites"], "dietary": ["gluten-free"] },
+        { "name": "Lentilles du Puy", "description": "Braised lentils, roast carrots, salsa verde", "price": 19, "allergens": ["celery", "mustard"], "dietary": ["vegan", "gluten-free"] },
+        { "name": "Duck leg confit", "description": "Sarladaise potatoes, frisée, walnut dressing", "price": 26, "allergens": ["nuts", "mustard"], "dietary": ["gluten-free"] }
+      ]
+    },
+    {
+      "title": "Cheese",
+      "items": [
+        { "name": "Saint-Marcellin", "description": "Baked in its crock, toasted country bread", "price": 9, "allergens": ["milk", "gluten"], "dietary": ["vegetarian"] },
+        { "name": "Three cheeses", "description": "From Mons, the affineur's choice", "price": 14, "allergens": ["milk"], "dietary": ["vegetarian"] }
+      ]
+    },
+    {
+      "title": "Desserts",
+      "items": [
+        { "name": "Tarte aux pralines roses", "description": "Lyon's pink praline tart, crème fraîche", "price": 10, "allergens": ["gluten", "eggs", "milk", "nuts"] },
+        { "name": "Mousse au chocolat", "description": "Served from the bowl, as much as you like", "price": 9, "allergens": ["eggs", "milk"], "dietary": ["vegetarian", "gluten-free"] },
+        { "name": "Poached pear", "description": "Red wine, cinnamon, sorbet", "price": 9, "allergens": ["sulphites"], "dietary": ["vegan", "gluten-free"] }
+      ]
+    },
+    {
+      "title": "Wine by the glass",
+      "note": "12 cl glass or 50 cl pot lyonnais",
+      "items": [
+        { "name": "Beaujolais, Morgon 2023", "variants": [{ "label": "Glass", "price": 8 }, { "label": "Pot", "price": 29 }], "allergens": ["sulphites"] },
+        { "name": "Côtes du Rhône, Grenache 2022", "variants": [{ "label": "Glass", "price": 7 }, { "label": "Pot", "price": 26 }], "allergens": ["sulphites"] },
+        { "name": "Mâcon-Villages, Chardonnay 2023", "variants": [{ "label": "Glass", "price": 8 }, { "label": "Pot", "price": 30 }], "allergens": ["sulphites"] }
+      ]
+    }
+  ],
+  "footnotes": [
+    "Service is included. Tap water is free; just ask.",
+    "Tell us about any allergy before you order. Our kitchen handles all 14 allergens."
+  ]
+}

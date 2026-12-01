@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "menu-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Turn rough notes about a restaurant, café or bar into a print-ready menu and a mobile web menu. Install with /plugin marketplace add isatimur/menu-md.",
+  "plugins": [
+    {
+      "name": "menu-md",
+      "source": "./",
+      "description": "menu-md skill + zero-dependency renderer: menu JSON → print menu (A4/Letter) and web menu. Five themes, EU allergens, multi-currency prices, bilingual menus.",
+      "homepage": "https://isatimur.github.io/menu-md/",
+      "license": "MIT",
+      "keywords": ["menu", "restaurant", "cafe", "bar", "print", "allergens", "qr-menu"]
+    }
+  ]
+}

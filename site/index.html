@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>menu-md: turn rough notes into a menu you can print</title>
+<meta name="description" content="An agent skill that turns rough notes about a restaurant, café or bar into a print-ready menu and a mobile web menu. Five themes, the 14 EU allergens, prices in any currency. Open source, MIT.">
+<meta property="og:title" content="menu-md">
+<meta property="og:description" content="Turn rough notes about your restaurant, café or bar into a menu you can print and a menu for phones.">
+<meta property="og:image" content="shots/izakaya-kumo-print.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23131211'/%3E%3Cpath d='M8 11h16M8 16h11M8 21h13' stroke='%23f0ece4' stroke-width='2.4' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='21' r='2' fill='%23e2462f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Libre+Franklin:ital,wght@0,400..700;1,400..700&family=Courier+Prime:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="#">menu<span>.md</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#install">Install</a>
+      <a href="#themes">Themes</a>
+      <a href="#examples">Examples</a>
+      <a class="gh" href="https://github.com/isatimur/menu-md">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="ticket-line"><span>No. 001</span><span class="dots"></span><span>An agent skill, MIT licence</span></p>
+      <h1>Turn rough notes about your restaurant, café or bar into a menu you can print and a menu for phones.</h1>
+      <p class="lede">Tell your coding agent what you serve. It writes the menu, shows you three looks, and hands you an A4 or US Letter page plus a single-file web menu.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#install">Install the skill</a>
+        <a class="btn btn-ghost" href="examples/izakaya-kumo-print.html">Open a real menu</a>
+      </div>
+    </div>
+    <div class="table" aria-label="Menus made with menu-md">
+      <a class="shot shot-a" href="examples/bistrot-lune-basse-print.html"><img src="shots/bistrot-lune-basse-print.jpg" alt="Bistrot Lune Basse, a blackboard bistro menu in the Chalk theme" width="993" height="1405"></a>
+      <a class="shot shot-b" href="examples/izakaya-kumo-print.html"><img src="shots/izakaya-kumo-print.jpg" alt="Izakaya Kumo, a bilingual English and Portuguese menu in the Izakaya theme" width="993" height="1405"></a>
+      <a class="shot shot-c" href="examples/the-brass-heron-print.html"><img src="shots/the-brass-heron-print.jpg" alt="The Brass Heron, a cocktail list in the Deco theme" width="1021" height="1321"></a>
+      <a class="phone" href="examples/izakaya-kumo-web.html"><img src="shots/izakaya-kumo-web.jpg" alt="The same izakaya menu as a phone web menu, with an EN and PT switch" width="780" height="1688"></a>
+    </div>
+    <p class="wrap caption">Real output. Every page above came from the renderer in this repo. Click one to open it.</p>
+  </section>
+
+  <section class="how" id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li>
+          <div class="step-head"><span class="num">1</span><h3>Tell your agent what you serve</h3><span class="dots"></span><span class="price">notes</span></div>
+          <p>Paste a list, a photo transcript or a messy message. Dishes, prices, which ones have nuts. The agent asks only about gaps, like the currency.</p>
+        </li>
+        <li>
+          <div class="step-head"><span class="num">2</span><h3>Pick a look from three previews</h3><span class="dots"></span><span class="price">theme</span></div>
+          <p>The skill renders your own menu in three themes side by side. You choose by looking, not by reading a list of names.</p>
+        </li>
+        <li>
+          <div class="step-head"><span class="num">3</span><h3>Print it, or put it online</h3><span class="dots"></span><span class="price">HTML</span></div>
+          <p>You get a print page that fits A4 or US Letter, and a phone menu in one HTML file. Print to PDF from your browser. Add a QR code that points to the phone menu.</p>
+        </li>
+      </ol>
+      <ul class="facts">
+        <li>The 14 EU allergens as numbers, with a legend that lists only the ones you use</li>
+        <li>Vegan, vegetarian, gluten-free and spicy marks</li>
+        <li>Prices in any currency, formatted for your country</li>
+        <li>Two languages on one menu, or a language switch on the phone</li>
+        <li>Chef's specials, sizes like small and large, footnotes for service and allergies</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="install" id="install">
+    <div class="wrap install-grid">
+      <div>
+        <h2>Install</h2>
+        <p>menu-md is a skill: a folder of instructions and a small renderer that your agent runs. It needs Node 20 or newer and nothing else.</p>
+      </div>
+      <div class="codes">
+        <div class="code">
+          <p class="code-label">Claude Code</p>
+          <pre><code>/plugin marketplace add isatimur/menu-md
+/plugin install menu-md@menu-md</code></pre>
+          <button class="copy" type="button" data-copy="/plugin marketplace add isatimur/menu-md&#10;/plugin install menu-md@menu-md">Copy</button>
+        </div>
+        <div class="code">
+          <p class="code-label">Cursor, Codex and other agents (skills.sh)</p>
+          <pre><code>npx skills add isatimur/menu-md</code></pre>
+          <button class="copy" type="button" data-copy="npx skills add isatimur/menu-md">Copy</button>
+        </div>
+        <div class="code code-ask">
+          <p class="code-label">Then ask</p>
+          <pre><code>Make a menu for my wine bar. Here are my notes: …</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="themes" id="themes">
+    <div class="wrap">
+      <h2>Five themes</h2>
+      <p class="section-lede">One menu, five themes. Each theme has its own fonts, layout and details, not just new colours.</p>
+      <div class="theme-grid">
+        <figure><a href="shots/theme-chalk.jpg"><img src="shots/theme-chalk.jpg" alt="The bistro menu in the Chalk theme" loading="lazy" width="993" height="1405"></a><figcaption><b>Chalk</b> Blackboard bistro. Hand-lettered chalk on slate, a wooden frame, dotted leaders.</figcaption></figure>
+        <figure><a href="shots/theme-trattoria.jpg"><img src="shots/theme-trattoria.jpg" alt="The bistro menu in the Trattoria theme" loading="lazy" width="993" height="1405"></a><figcaption><b>Trattoria</b> Centred Bodoni capitals, Garamond italics, bottle green and tomato red.</figcaption></figure>
+        <figure><a href="shots/theme-roast.jpg"><img src="shots/theme-roast.jpg" alt="The bistro menu in the Roast theme" loading="lazy" width="993" height="1405"></a><figcaption><b>Roast</b> Specialty coffee. A Swiss grid, numbered sections, mono prices, one cobalt accent.</figcaption></figure>
+        <figure><a href="shots/theme-deco.jpg"><img src="shots/theme-deco.jpg" alt="The bistro menu in the Deco theme" loading="lazy" width="993" height="1405"></a><figcaption><b>Deco</b> Cocktail bar. Brass on teal-black, a sunburst fan, geometric capitals.</figcaption></figure>
+        <figure><a href="shots/theme-izakaya.jpg"><img src="shots/theme-izakaya.jpg" alt="The bistro menu in the Izakaya theme" loading="lazy" width="993" height="1405"></a><figcaption><b>Izakaya</b> Mincho headings, a vermilion hanko stamp, indigo specials on washi.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="examples" id="examples">
+    <div class="wrap">
+      <h2>Example menus</h2>
+      <p class="section-lede">Five made-up places with real-looking dishes and prices. Open the print page or the phone page.</p>
+      <ul class="example-list">
+        <li>
+          <img src="shots/bistrot-lune-basse-print.jpg" alt="" loading="lazy" width="993" height="1405">
+          <div><h3>Bistrot Lune Basse</h3><p>French bistro in Lyon. Euros, two columns, a QR code.</p>
+          <p class="links"><a href="examples/bistrot-lune-basse-print.html">Print</a><a href="examples/bistrot-lune-basse-web.html">Phone</a></p></div>
+        </li>
+        <li>
+          <img src="shots/trattoria-lucciola-print.jpg" alt="" loading="lazy" width="993" height="1405">
+          <div><h3>Trattoria Lucciola</h3><p>Italian in London. Pounds, two pages, a service charge.</p>
+          <p class="links"><a href="examples/trattoria-lucciola-print.html">Print</a><a href="examples/trattoria-lucciola-web.html">Phone</a></p></div>
+        </li>
+        <li>
+          <img src="shots/kiln-street-coffee-print.jpg" alt="" loading="lazy" width="1021" height="1321">
+          <div><h3>Kiln Street</h3><p>Coffee bar in Portland. Dollars, US Letter, cup sizes.</p>
+          <p class="links"><a href="examples/kiln-street-coffee-print.html">Print</a><a href="examples/kiln-street-coffee-web.html">Phone</a></p></div>
+        </li>
+        <li>
+          <img src="shots/the-brass-heron-print.jpg" alt="" loading="lazy" width="1021" height="1321">
+          <div><h3>The Brass Heron</h3><p>Cocktail bar in Chicago. Zero-proof drinks, a market price.</p>
+          <p class="links"><a href="examples/the-brass-heron-print.html">Print</a><a href="examples/the-brass-heron-web.html">Phone</a></p></div>
+        </li>
+        <li>
+          <img src="shots/izakaya-kumo-print.jpg" alt="" loading="lazy" width="993" height="1405">
+          <div><h3>Izakaya Kumo</h3><p>Izakaya in Porto. English and Portuguese on one page.</p>
+          <p class="links"><a href="examples/izakaya-kumo-print.html">Print</a><a href="examples/izakaya-kumo-web.html">Phone</a></p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">menu<span>.md</span></p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/menu-md">Source on GitHub</a>.</p>
+    <p>Sister project: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, the same idea for slide decks.</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('.copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    navigator.clipboard.writeText(b.dataset.copy).then(function () {
+      b.textContent = 'Copied';
+      setTimeout(function () { b.textContent = 'Copy'; }, 1600);
+    });
+  });
+});
+</script>
+</body>
+</html>

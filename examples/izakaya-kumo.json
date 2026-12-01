@@ -1,0 +1,77 @@
+{
+  "$schema": "../schema/menu.schema.json",
+  "venue": {
+    "name": "Izakaya Kumo",
+    "mark": "雲",
+    "kind": { "en": "Japanese tavern", "pt": "Taberna japonesa" },
+    "tagline": { "en": "Charcoal skewers, small plates and sake", "pt": "Espetadas no carvão, pratinhos e saqué" },
+    "address": "Rua do Almada 300, Porto",
+    "phone": "+351 220 000 000",
+    "hours": { "en": "Tue–Sun, 19:00–00:00", "pt": "Ter–Dom, 19h00–00h00" }
+  },
+  "currency": "EUR",
+  "locale": "pt-PT",
+  "languages": ["en", "pt"],
+  "theme": "izakaya",
+  "url": "https://kumo.example/menu",
+  "qr": true,
+  "layout": { "columns": 2, "paper": "a4" },
+  "sections": [
+    {
+      "title": { "en": "To start", "pt": "Para começar" },
+      "items": [
+        { "name": "Edamame", "description": { "en": "Sea salt or yuzu-chilli", "pt": "Flor de sal ou yuzu e malagueta" }, "price": 4.5, "allergens": ["soy"], "dietary": ["vegan", "gluten-free"] },
+        { "name": "Sunomono", "description": { "en": "Cucumber and wakame in sweet vinegar", "pt": "Pepino e wakame em vinagre doce" }, "price": 5, "allergens": ["sesame"], "dietary": ["vegan"] },
+        { "name": { "en": "Tuna tataki", "pt": "Tataki de atum" }, "description": { "en": "Seared Azores tuna, ponzu, crispy garlic", "pt": "Atum dos Açores selado, ponzu, alho crocante" }, "price": 13.5, "allergens": ["fish", "soy", "gluten"] },
+        { "name": "Agedashi tofu", "description": { "en": "Fried tofu in warm dashi, grated daikon", "pt": "Tofu frito em dashi quente, daikon ralado" }, "price": 7, "allergens": ["soy", "fish", "gluten"] }
+      ]
+    },
+    {
+      "title": { "en": "Kushiyaki", "pt": "Kushiyaki" },
+      "note": { "en": "Grilled over binchotan charcoal, two skewers", "pt": "Grelhado em carvão binchotan, duas espetadas" },
+      "items": [
+        { "name": "Negima", "description": { "en": "Chicken thigh and leek, tare", "pt": "Coxa de frango e alho-francês, tare" }, "price": 6, "allergens": ["soy", "gluten"] },
+        { "name": "Tsukune", "description": { "en": "Chicken meatball, egg yolk to dip", "pt": "Almôndega de frango, gema para molhar" }, "price": 6.5, "allergens": ["eggs", "soy", "gluten"] },
+        { "name": { "en": "Black pork belly", "pt": "Entremeada de porco preto" }, "description": { "en": "Alentejo pork, shichimi, lemon", "pt": "Porco alentejano, shichimi, limão" }, "price": 7, "allergens": ["sesame"], "dietary": ["spicy", "gluten-free"], "special": true, "badge": { "en": "From Portugal", "pt": "Produto nacional" } },
+        { "name": "Shiitake", "description": { "en": "Miso butter, chives", "pt": "Manteiga de miso, cebolinho" }, "price": 5, "allergens": ["soy", "milk"], "dietary": ["vegetarian"] },
+        { "name": { "en": "Prawns", "pt": "Camarão" }, "description": { "en": "Salt, sansho pepper", "pt": "Sal, pimenta sansho" }, "price": 8.5, "allergens": ["crustaceans"], "dietary": ["gluten-free"] }
+      ]
+    },
+    {
+      "title": { "en": "Fried", "pt": "Fritos" },
+      "items": [
+        { "name": "Karaage", "description": { "en": "Ginger and soy fried chicken, kewpie mayo", "pt": "Frango frito com gengibre e soja, maionese kewpie" }, "price": 9, "allergens": ["gluten", "soy", "eggs", "mustard"] },
+        { "name": { "en": "Vegetable tempura", "pt": "Tempura de legumes" }, "description": { "en": "Seasonal vegetables, tentsuyu", "pt": "Legumes da época, tentsuyu" }, "price": 8.5, "allergens": ["gluten", "soy", "fish"] },
+        { "name": { "en": "Squid karaage", "pt": "Lulas karaage" }, "description": { "en": "Lemon, sea salt", "pt": "Limão, flor de sal" }, "price": 10, "allergens": ["molluscs", "gluten"] }
+      ]
+    },
+    {
+      "title": { "en": "Rice & noodles", "pt": "Arroz e massas" },
+      "items": [
+        { "name": "Onigiri", "description": { "en": "Salmon or umeboshi plum, nori", "pt": "Salmão ou ameixa umeboshi, nori" }, "price": 4, "allergens": ["fish"], "dietary": ["gluten-free"] },
+        { "name": "Yaki udon", "description": { "en": "Stir-fried udon, cabbage, pork, katsuobushi", "pt": "Udon salteado, couve, porco, katsuobushi" }, "price": 12, "allergens": ["gluten", "soy", "fish"] },
+        { "name": "Ochazuke", "description": { "en": "Rice in green tea broth, salmon, wasabi", "pt": "Arroz em caldo de chá verde, salmão, wasabi" }, "price": 9, "allergens": ["fish", "sesame"] }
+      ]
+    },
+    {
+      "title": { "en": "Sake & drinks", "pt": "Saqué e bebidas" },
+      "items": [
+        { "name": "Junmai, Hakkaisan", "description": { "en": "Dry and clean, served warm or cold", "pt": "Seco e limpo, quente ou frio" }, "variants": [{ "label": { "en": "Glass", "pt": "Copo" }, "price": 7 }, { "label": "Tokkuri", "price": 18 }] },
+        { "name": "Highball", "description": { "en": "Japanese whisky, soda, lemon peel", "pt": "Whisky japonês, soda, casca de limão" }, "price": 9 },
+        { "name": "Umeshu", "description": { "en": "Plum liqueur on the rocks", "pt": "Licor de ameixa com gelo" }, "price": 6.5, "allergens": ["sulphites"] },
+        { "name": { "en": "Draft beer", "pt": "Imperial" }, "variants": [{ "label": "30 cl", "price": 3.5 }, { "label": "50 cl", "price": 5 }], "allergens": ["gluten"] }
+      ]
+    },
+    {
+      "title": { "en": "Sweet", "pt": "Doces" },
+      "items": [
+        { "name": { "en": "Matcha pudding", "pt": "Pudim de matcha" }, "description": { "en": "Kuromitsu syrup", "pt": "Calda kuromitsu" }, "price": 5.5, "allergens": ["milk", "eggs"], "dietary": ["vegetarian", "gluten-free"] },
+        { "name": "Mochi", "description": { "en": "Two pieces: yuzu and black sesame", "pt": "Duas peças: yuzu e sésamo preto" }, "price": 5, "allergens": ["sesame", "milk"], "dietary": ["vegetarian"] }
+      ]
+    }
+  ],
+  "footnotes": [
+    { "en": "VAT included at the legal rate. No service charge.", "pt": "IVA incluído à taxa legal. Não cobramos serviço." },
+    { "en": "Ask our team about allergens. We cannot rule out traces.", "pt": "Pergunte à nossa equipa sobre alergénios. Não podemos excluir vestígios." }
+  ]
+}

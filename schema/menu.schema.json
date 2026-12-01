@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/isatimur/menu-md/main/schema/menu.schema.json",
+  "title": "menu-md menu",
+  "description": "One menu for a restaurant, café or bar. Render it with `menu-md render`.",
+  "type": "object",
+  "required": ["venue", "currency", "sections"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "venue": { "$ref": "#/$defs/venue" },
+    "currency": {
+      "description": "ISO 4217 currency code, e.g. EUR, GBP, USD.",
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "locale": {
+      "description": "BCP 47 locale for number formatting, e.g. pt-PT, en-GB. Defaults to the first language.",
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+    },
+    "languages": {
+      "description": "Languages present in the text fields. The first one is the default.",
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/langCode" }
+    },
+    "theme": { "$ref": "#/$defs/themeId" },
+    "url": {
+      "description": "Public URL of the web menu. Used for the QR code on the printed menu.",
+      "type": "string",
+      "pattern": "^https?://"
+    },
+    "qr": {
+      "description": "Print a QR code that points to `url`. Needs `url`.",
+      "type": "boolean"
+    },
+    "layout": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "columns": { "enum": [1, 2] },
+        "pages": { "enum": [1, 2] },
+        "paper": { "enum": ["a4", "letter"] },
+        "priceStyle": {
+          "description": "symbol: €12.50. plain: 12.50 (the currency shows once in the footer).",
+          "enum": ["symbol", "plain"]
+        }
+      }
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/section" }
+    },
+    "footnotes": {
+      "description": "Short lines at the foot of the menu: service charge, allergen notice, tax.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/text" }
+    }
+  },
+  "$defs": {
+    "langCode": { "type": "string", "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$" },
+    "themeId": { "enum": ["chalk", "trattoria", "roast", "deco", "izakaya"] },
+    "text": {
+      "description": "A plain string, or an object keyed by language code: { \"en\": \"Squid\", \"pt\": \"Lulas\" }.",
+      "oneOf": [
+        { "type": "string", "minLength": 1 },
+        {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": { "pattern": "^[a-z]{2,3}(-[A-Z]{2})?$" },
+          "additionalProperties": { "type": "string", "minLength": 1 }
+        }
+      ]
+    },
+    "venue": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "kind": { "$ref": "#/$defs/text", "description": "Small line above the name, e.g. Trattoria, Coffee roasters." },
+        "tagline": { "$ref": "#/$defs/text" },
+        "mark": { "type": "string", "minLength": 1, "maxLength": 3, "description": "One to three characters for a stamp or monogram." },
+        "address": { "type": "string" },
+        "phone": { "type": "string" },
+        "hours": { "$ref": "#/$defs/text" },
+        "website": { "type": "string" }
+      }
+    },
+    "section": {
+      "type": "object",
+      "required": ["title", "items"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "$ref": "#/$defs/text" },
+        "note": { "$ref": "#/$defs/text" },
+        "pageBreak": {
+          "description": "Start this section on page two (with layout.pages = 2).",
+          "type": "boolean"
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/item" }
+        }
+      }
+    },
+    "item": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "$ref": "#/$defs/text" },
+        "description": { "$ref": "#/$defs/text" },
+        "price": { "type": "number", "minimum": 0 },
+        "priceNote": { "$ref": "#/$defs/text", "description": "Shown instead of a price, e.g. 'market price'." },
+        "variants": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["label", "price"],
+            "additionalProperties": false,
+            "properties": {
+              "label": { "$ref": "#/$defs/text" },
+              "price": { "type": "number", "minimum": 0 }
+            }
+          }
+        },
+        "allergens": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["gluten", "crustaceans", "eggs", "fish", "peanuts", "soy", "milk", "nuts", "celery", "mustard", "sesame", "sulphites", "lupin", "molluscs"] }
+        },
+        "dietary": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["vegan", "vegetarian", "gluten-free", "spicy"] }
+        },
+        "special": { "type": "boolean", "description": "Highlight this item." },
+        "badge": { "$ref": "#/$defs/text", "description": "Label for a special. Defaults to \"Chef's special\"." }
+      }
+    }
+  }
+}

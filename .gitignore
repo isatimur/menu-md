@@ -1,0 +1,9 @@
+node_modules/
+.cache/
+*.log
+.DS_Store
+# Output from trying the CLI in the repo root
+/*-print.html
+/*-web.html
+/*-preview/
+/*.pdf

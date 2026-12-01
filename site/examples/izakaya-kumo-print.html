@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="menu-md">
+<title>Izakaya Kumo · Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}
+ul{list-style:none}
+body{background:var(--paper);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;text-rendering:optimizeLegibility;font-kerning:normal;-webkit-font-smoothing:antialiased}
+.mark{display:none}
+.venue-name{font-size:var(--name-size,3.5em);overflow-wrap:break-word;text-wrap:balance}
+.tagline,.section-title,.item-desc{text-wrap:pretty}
+.item-head{display:flex;align-items:baseline;gap:.5em}
+.item-name{flex:0 1 auto;font-size:1em}
+.leader{flex:1 1 1em;min-width:1em;height:0}
+.price{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}
+.marks{white-space:nowrap}
+.diet{display:inline-block;font-size:.6em;line-height:1.35;letter-spacing:.04em;margin-left:.4em;vertical-align:.2em;font-style:normal}
+abbr.diet{text-decoration:none;cursor:help}
+.diet-spicy svg{width:1.5em;height:1.5em;vertical-align:-.35em}
+.alg{font-size:.62em;margin-left:.3em;vertical-align:.45em;line-height:0;letter-spacing:.02em;font-style:normal}
+.variants{display:flex;flex-wrap:wrap;gap:.1em 1.1em;margin-top:.15em}
+.variant{white-space:nowrap}
+.v-price{margin-left:.35em;font-variant-numeric:tabular-nums lining-nums}
+.badge{font-style:normal}
+.legend{display:flex;flex-wrap:wrap;gap:.1em .9em;margin:.2em 0 .45em}
+.legend li{white-space:nowrap}
+.legend-title{margin-right:.2em}
+.footnotes p+p{margin-top:.2em}
+.info{margin-top:.45em}
+.colophon-row{display:flex;gap:1.4em;align-items:flex-end}
+.colophon-text{flex:1 1 auto;min-width:0}
+.qr{flex:none;width:21mm;text-align:center;font-size:.72em;line-height:1.2}
+.qr-tile{background:#fff;padding:1mm;display:block}
+.qr-svg{display:block;width:100%;height:auto}
+.qr figcaption{margin-top:.35em}
+
+body.print{background:#6f6d68}
+.paper-a4{--pw:210mm;--ph:297mm}
+.paper-letter{--pw:215.9mm;--ph:279.4mm}
+.sheet{position:relative;width:var(--pw);height:var(--ph);margin:10mm auto;overflow:hidden;background-color:var(--paper);box-shadow:0 8px 34px rgba(0,0,0,.4)}
+.sheet-inner{position:absolute;inset:var(--margin,15mm);overflow:hidden}
+.flow{min-height:100%;display:flex;flex-direction:column;font-size:calc(var(--base,10pt) * var(--scale,1))}
+.flow>.sections{flex:1 0 auto}
+.cols-2 .print-sections{column-count:2;column-gap:var(--col-gap,9mm)}
+.cols-1 .print-sections{display:flex;flex-direction:column;justify-content:center}
+.print .section-head{break-inside:avoid;break-after:avoid}
+.print .item{break-inside:avoid}
+.print .colophon{margin-top:1em;break-inside:avoid}
+.masthead-small{margin-bottom:1em}
+.masthead-small .venue-name{font-size:calc(var(--name-size,3.5em) * .45)}
+@media print{
+  body.print{background:none}
+  .sheet{margin:0;box-shadow:none;break-after:page}
+  .sheet:last-of-type{break-after:auto}
+}
+
+body.web{font-size:16px;min-height:100vh}
+.web .w-wrap{max-width:640px;margin:0 auto;padding:28px 20px 64px;font-size:17px}
+.web .masthead{margin-bottom:1.2em}
+.web .venue-name{font-size:min(calc(var(--name-size,3.5em) * .72),13vw)}
+.web .w-bar{position:sticky;top:0;z-index:5;display:flex;gap:.6rem;align-items:center;padding:.55rem 0;margin:0 0 .5rem;background:var(--paper);border-bottom:1px solid var(--rule)}
+.web .w-nav{display:flex;gap:.15rem;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;-webkit-mask:linear-gradient(90deg,#000 88%,transparent);mask:linear-gradient(90deg,#000 88%,transparent)}
+.web .w-nav::-webkit-scrollbar{display:none}
+.web .w-nav a{white-space:nowrap;padding:.45em .7em;text-decoration:none;color:inherit;border-radius:2em}
+.web .w-lang{display:flex;gap:.25rem;flex:none}
+.web .w-lang button{font:600 .72rem/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:.5em .6em;border:1px solid var(--rule);border-radius:2em;background:transparent;color:inherit;cursor:pointer}
+.web .section{padding-top:1.6em;scroll-margin-top:3.6rem}
+.web .item{margin:.3em 0;padding-top:.45em;padding-bottom:.45em}
+.web .alg-line{font-size:.78em;opacity:.8;margin-top:.2em}
+.web .colophon{margin-top:2.2em;padding-top:1em}
+.web a{color:inherit}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+.theme-izakaya{--paper:#f4f0e6;--ink:#1b1a18;--muted:#5e584f;--accent:#c23b22;--accent2:#22304d;--rule:#1b1a18;--base:10pt;--margin:15mm;--col-gap:10mm;--name-size:3.4em}
+.theme-izakaya .sheet,body.web.theme-izakaya{background-color:#f4f0e6;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .09' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .28 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E")}
+.theme-izakaya .flow,.theme-izakaya .w-wrap{font-family:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;line-height:1.35}
+.theme-izakaya .masthead{display:grid;grid-template-columns:auto 1fr;column-gap:1em;align-items:center;border-bottom:3px solid var(--ink);padding-bottom:.85em;margin-bottom:1.25em}
+.theme-izakaya .mark{display:grid;place-items:center;grid-row:1/span 3;width:2.1em;height:2.1em;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:1.75em;line-height:1;color:#f8efe4;background:var(--accent);border-radius:.18em;box-shadow:inset 0 0 0 .09em #f4f0e6,inset 0 0 0 .14em var(--accent);transform:rotate(-4deg)}
+.theme-izakaya .kind{font-weight:500;font-size:.78em;letter-spacing:.32em;text-transform:uppercase;color:var(--accent)}
+.theme-izakaya .venue-name{font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;line-height:1.02;letter-spacing:.01em}
+.theme-izakaya .tagline{font-size:.92em;color:var(--muted);margin-top:.2em}
+.theme-izakaya .ornament{display:none}
+.theme-izakaya .section{margin-bottom:1.15em}
+.theme-izakaya .section-head{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.6em;margin-bottom:.3em}
+.theme-izakaya .section-title{font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:1.38em;line-height:1.2}
+.theme-izakaya .section-title::before{content:"";display:inline-block;width:.5em;height:.5em;border-radius:50%;background:var(--accent);margin-right:.45em;vertical-align:.12em}
+.theme-izakaya .section-alt{font-size:.8em;letter-spacing:.08em;color:var(--muted)}
+.theme-izakaya .section-note{flex-basis:100%;font-size:.8em;color:var(--muted)}
+.theme-izakaya .item{padding:.4em 0;border-bottom:1px dashed rgba(27,26,24,.28)}
+.theme-izakaya .item:last-child{border-bottom:0}
+.theme-izakaya .item-name{font-weight:700;font-size:1em}
+.theme-izakaya .item-alt{font-size:.84em;color:var(--muted)}
+.theme-izakaya .leader{border-bottom:1px dotted rgba(27,26,24,.45);transform:translateY(-.3em)}
+.theme-izakaya .price,.theme-izakaya .v-price{font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:1.05em}
+.theme-izakaya .item-desc{font-size:.84em;color:var(--muted)}
+.theme-izakaya .variants{font-size:.86em}
+.theme-izakaya .diet{font-weight:700;color:#3f6b3a;border:1px solid currentColor;border-radius:.2em;padding:0 .3em}
+.theme-izakaya .diet-spicy{color:var(--accent);border:0}
+.theme-izakaya .alg{color:var(--accent);font-weight:500}
+.theme-izakaya .item.special{background:var(--accent2);color:#f4f0e6;padding:.55em .7em;border:0;margin:.35em 0}
+.theme-izakaya .item.special .item-desc,.theme-izakaya .item.special .item-alt{color:rgba(244,240,230,.78)}
+.theme-izakaya .item.special .leader{border-color:rgba(244,240,230,.4)}
+.theme-izakaya .item.special .alg{color:#ffb4a3}
+.theme-izakaya .item.special .diet{color:#cfe8c4}
+.theme-izakaya .badge{display:inline-block;background:var(--accent);color:#fff;font-size:.66em;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:.15em .55em;margin-bottom:.3em}
+.theme-izakaya .cols-2 .sections,.theme-izakaya.cols-2 .sections{column-rule:1px solid rgba(27,26,24,.18)}
+.theme-izakaya .colophon{border-top:3px solid var(--ink);padding-top:.6em;font-size:.8em;color:var(--muted)}
+.theme-izakaya .legend-title{font-weight:700;color:var(--ink);letter-spacing:.1em}
+.theme-izakaya .legend b{color:var(--accent)}
+.theme-izakaya .w-nav a{font-weight:700;font-size:.85rem}
+.theme-izakaya .w-nav a:hover,.theme-izakaya .w-nav a:focus-visible{color:var(--accent)}
+.theme-izakaya .w-lang button[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+@page{size:A4;margin:0}</style>
+</head>
+<body class="mm print theme-izakaya paper-a4 cols-2">
+<div class="sheet" data-page="1"><div class="sheet-inner"><div class="flow">
+<header class="masthead">
+<div class="mark" aria-hidden="true">雲</div>
+<p class="kind">Japanese tavern</p>
+<h1 class="venue-name">Izakaya Kumo</h1>
+<p class="tagline">Charcoal skewers, small plates and sake</p>
+<div class="ornament" aria-hidden="true"></div>
+</header>
+<main class="sections print-sections">
+<section class="section" id="s-1">
+<header class="section-head"><h2 class="section-title">To start</h2><p class="section-alt" lang="pt">Para começar</p></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Edamame<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Soy">6</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">4,50 €</span></div>
+<p class="item-desc">Sea salt or yuzu-chilli</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Sunomono<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><sup class="alg" title="Contains: Sesame">11</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">5,00 €</span></div>
+<p class="item-desc">Cucumber and wakame in sweet vinegar</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Tuna tataki<span class="marks"><sup class="alg" title="Contains: Gluten, Fish, Soy">1·4·6</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">13,50 €</span></div>
+<p class="item-alt" lang="pt">Tataki de atum</p><p class="item-desc">Seared Azores tuna, ponzu, crispy garlic</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Agedashi tofu<span class="marks"><sup class="alg" title="Contains: Gluten, Fish, Soy">1·4·6</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">7,00 €</span></div>
+<p class="item-desc">Fried tofu in warm dashi, grated daikon</p>
+</article>
+</section>
+<section class="section" id="s-2">
+<header class="section-head"><h2 class="section-title">Kushiyaki</h2><p class="section-note">Grilled over binchotan charcoal, two skewers</p></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Negima<span class="marks"><sup class="alg" title="Contains: Gluten, Soy">1·6</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">6,00 €</span></div>
+<p class="item-desc">Chicken thigh and leek, tare</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Tsukune<span class="marks"><sup class="alg" title="Contains: Gluten, Eggs, Soy">1·3·6</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">6,50 €</span></div>
+<p class="item-desc">Chicken meatball, egg yolk to dip</p>
+</article>
+<article class="item special">
+<p class="badge">From Portugal</p><div class="item-head"><h3 class="item-name">Black pork belly<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><span class="diet diet-spicy" title="Spicy" role="img" aria-label="Spicy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.2c.5-.4 1.3-.2 1.5.4.2.5 0 1-.4 1.3.9.4 1.6 1.2 1.9 2.2.5 1.7-.2 3.6-1.2 5.5-2.4 4.7-6.9 9-12.1 9.9-1.3.2-2.6-.3-3-1.3-.3-.7 0-1.4.7-1.8 3.4-1.9 5.5-4.7 7-7.7.8-1.6 1.8-3.6 3.6-4.3.6-.3 1.2-.4 1.8-.3-.2-1.3.2-3.1.2-3.9z"/></svg></span><sup class="alg" title="Contains: Sesame">11</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">7,00 €</span></div>
+<p class="item-alt" lang="pt">Entremeada de porco preto</p><p class="item-desc">Alentejo pork, shichimi, lemon</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Shiitake<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><sup class="alg" title="Contains: Soy, Milk">6·7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">5,00 €</span></div>
+<p class="item-desc">Miso butter, chives</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Prawns<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Crustaceans">2</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">8,50 €</span></div>
+<p class="item-alt" lang="pt">Camarão</p><p class="item-desc">Salt, sansho pepper</p>
+</article>
+</section>
+<section class="section" id="s-3">
+<header class="section-head"><h2 class="section-title">Fried</h2><p class="section-alt" lang="pt">Fritos</p></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Karaage<span class="marks"><sup class="alg" title="Contains: Gluten, Eggs, Soy, Mustard">1·3·6·10</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9,00 €</span></div>
+<p class="item-desc">Ginger and soy fried chicken, kewpie mayo</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Vegetable tempura<span class="marks"><sup class="alg" title="Contains: Gluten, Fish, Soy">1·4·6</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">8,50 €</span></div>
+<p class="item-alt" lang="pt">Tempura de legumes</p><p class="item-desc">Seasonal vegetables, tentsuyu</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Squid karaage<span class="marks"><sup class="alg" title="Contains: Gluten, Molluscs">1·14</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">10,00 €</span></div>
+<p class="item-alt" lang="pt">Lulas karaage</p><p class="item-desc">Lemon, sea salt</p>
+</article>
+</section>
+<section class="section" id="s-4">
+<header class="section-head"><h2 class="section-title">Rice &amp; noodles</h2><p class="section-alt" lang="pt">Arroz e massas</p></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Onigiri<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Fish">4</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">4,00 €</span></div>
+<p class="item-desc">Salmon or umeboshi plum, nori</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Yaki udon<span class="marks"><sup class="alg" title="Contains: Gluten, Fish, Soy">1·4·6</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">12,00 €</span></div>
+<p class="item-desc">Stir-fried udon, cabbage, pork, katsuobushi</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Ochazuke<span class="marks"><sup class="alg" title="Contains: Fish, Sesame">4·11</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9,00 €</span></div>
+<p class="item-desc">Rice in green tea broth, salmon, wasabi</p>
+</article>
+</section>
+<section class="section" id="s-5">
+<header class="section-head"><h2 class="section-title">Sake &amp; drinks</h2><p class="section-alt" lang="pt">Saqué e bebidas</p></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Junmai, Hakkaisan<span class="marks"></span></h3></div>
+<p class="item-desc">Dry and clean, served warm or cold</p><p class="variants"><span class="variant"><span class="v-label">Glass</span><span class="v-price">7,00 €</span></span><span class="variant"><span class="v-label">Tokkuri</span><span class="v-price">18,00 €</span></span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Highball<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9,00 €</span></div>
+<p class="item-desc">Japanese whisky, soda, lemon peel</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Umeshu<span class="marks"><sup class="alg" title="Contains: Sulphites">12</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">6,50 €</span></div>
+<p class="item-desc">Plum liqueur on the rocks</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Draft beer<span class="marks"><sup class="alg" title="Contains: Gluten">1</sup></span></h3></div>
+<p class="item-alt" lang="pt">Imperial</p><p class="variants"><span class="variant"><span class="v-label">30 cl</span><span class="v-price">3,50 €</span></span><span class="variant"><span class="v-label">50 cl</span><span class="v-price">5,00 €</span></span></p>
+</article>
+</section>
+<section class="section" id="s-6">
+<header class="section-head"><h2 class="section-title">Sweet</h2><p class="section-alt" lang="pt">Doces</p></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Matcha pudding<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Eggs, Milk">3·7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">5,50 €</span></div>
+<p class="item-alt" lang="pt">Pudim de matcha</p><p class="item-desc">Kuromitsu syrup</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Mochi<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><sup class="alg" title="Contains: Milk, Sesame">7·11</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">5,00 €</span></div>
+<p class="item-desc">Two pieces: yuzu and black sesame</p>
+</article>
+</section>
+</main>
+<footer class="colophon"><div class="colophon-row"><div class="colophon-text"><ul class="legend legend-allergens"><li class="legend-title">Allergens</li><li><b>1</b> Gluten</li><li><b>2</b> Crustaceans</li><li><b>3</b> Eggs</li><li><b>4</b> Fish</li><li><b>6</b> Soy</li><li><b>7</b> Milk</li><li><b>10</b> Mustard</li><li><b>11</b> Sesame</li><li><b>12</b> Sulphites</li><li><b>14</b> Molluscs</li></ul>
+<ul class="legend legend-dietary"><li class="legend-title">Dietary</li><li><span class="diet diet-vegan">VG</span> Vegan</li><li><span class="diet diet-vegetarian">V</span> Vegetarian</li><li><span class="diet diet-gluten-free">GF</span> Gluten-free</li><li><span class="diet diet-spicy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.2c.5-.4 1.3-.2 1.5.4.2.5 0 1-.4 1.3.9.4 1.6 1.2 1.9 2.2.5 1.7-.2 3.6-1.2 5.5-2.4 4.7-6.9 9-12.1 9.9-1.3.2-2.6-.3-3-1.3-.3-.7 0-1.4.7-1.8 3.4-1.9 5.5-4.7 7-7.7.8-1.6 1.8-3.6 3.6-4.3.6-.3 1.2-.4 1.8-.3-.2-1.3.2-3.1.2-3.9z"/></svg></span> Spicy</li></ul>
+<div class="footnotes"><p>VAT included at the legal rate. No service charge.</p><p>Ask our team about allergens. We cannot rule out traces.</p></div>
+<p class="info">Rua do Almada 300, Porto · +351 220 000 000 · Tue–Sun, 19:00–00:00</p></div><figure class="qr"><span class="qr-tile"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" shape-rendering="crispEdges" role="img" class="qr-svg"><title>https://kumo.example/menu</title><rect width="33" height="33" fill="#fff"/><path d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM13 4h1v1h-1zM14 4h1v1h-1zM18 4h1v1h-1zM20 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM15 5h1v1h-1zM19 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM28 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM19 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM25 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM15 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM22 7h1v1h-1zM24 7h1v1h-1zM25 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM17 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM25 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM22 9h1v1h-1zM28 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM25 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM12 11h1v1h-1zM13 11h1v1h-1zM15 11h1v1h-1zM19 11h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM24 12h1v1h-1zM25 12h1v1h-1zM26 12h1v1h-1zM4 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM20 13h1v1h-1zM21 13h1v1h-1zM23 13h1v1h-1zM27 13h1v1h-1zM4 14h1v1h-1zM6 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM13 14h1v1h-1zM16 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM21 14h1v1h-1zM22 14h1v1h-1zM23 14h1v1h-1zM24 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM5 15h1v1h-1zM6 15h1v1h-1zM9 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM16 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM24 15h1v1h-1zM28 15h1v1h-1zM5 16h1v1h-1zM7 16h1v1h-1zM8 16h1v1h-1zM10 16h1v1h-1zM13 16h1v1h-1zM14 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM22 16h1v1h-1zM24 16h1v1h-1zM26 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM4 17h1v1h-1zM6 17h1v1h-1zM7 17h1v1h-1zM9 17h1v1h-1zM17 17h1v1h-1zM20 17h1v1h-1zM23 17h1v1h-1zM25 17h1v1h-1zM27 17h1v1h-1zM4 18h1v1h-1zM7 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM13 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM20 18h1v1h-1zM21 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM25 18h1v1h-1zM27 18h1v1h-1zM28 18h1v1h-1zM4 19h1v1h-1zM6 19h1v1h-1zM7 19h1v1h-1zM8 19h1v1h-1zM13 19h1v1h-1zM15 19h1v1h-1zM18 19h1v1h-1zM19 19h1v1h-1zM20 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM24 19h1v1h-1zM28 19h1v1h-1zM4 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM11 20h1v1h-1zM12 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM26 20h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM16 21h1v1h-1zM17 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM7 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM18 22h1v1h-1zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM4 23h1v1h-1zM10 23h1v1h-1zM12 23h1v1h-1zM14 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM24 23h1v1h-1zM25 23h1v1h-1zM27 23h1v1h-1zM28 23h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM7 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM14 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM22 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM26 24h1v1h-1zM4 25h1v1h-1zM6 25h1v1h-1zM7 25h1v1h-1zM8 25h1v1h-1zM10 25h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM14 25h1v1h-1zM15 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM27 25h1v1h-1zM28 25h1v1h-1zM4 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM10 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM16 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM18 27h1v1h-1zM19 27h1v1h-1zM20 27h1v1h-1zM21 27h1v1h-1zM23 27h1v1h-1zM24 27h1v1h-1zM25 27h1v1h-1zM28 27h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM9 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM15 28h1v1h-1zM16 28h1v1h-1zM17 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1z" fill="#111"/></svg></span><figcaption>Scan for the menu on your phone</figcaption></figure></div></footer>
+</div></div></div>
+<script>(function(){
+var root=document.documentElement;
+function fits(){var s=document.querySelectorAll('.sheet-inner'),ok=true;for(var i=0;i<s.length;i++){var f=s[i].firstElementChild;f.style.minHeight='0';
+var h=Math.max(f.scrollHeight,f.offsetHeight);if(h>s[i].clientHeight||s[i].scrollWidth>s[i].clientWidth+1)ok=false;f.style.minHeight='';}return ok;}
+function set(v){root.style.setProperty('--scale',v.toFixed(3));}
+function fit(){var lo=0.45,hi=1.2;set(hi);if(fits()){done(hi);return;}set(lo);if(!fits()){done(lo);return;}
+for(var i=0;i<16;i++){var mid=(lo+hi)/2;set(mid);if(fits())lo=mid;else hi=mid;}set(lo);done(lo);}
+function done(v){root.dataset.scale=v.toFixed(3);root.dataset.fit=fits()?'ok':'overflow';}
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(fit);
+})();</script>
+</body>
+</html>

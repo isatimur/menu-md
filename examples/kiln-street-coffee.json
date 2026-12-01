@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/menu.schema.json",
+  "venue": {
+    "name": "Kiln Street",
+    "kind": "Coffee · Bakery",
+    "tagline": "Light-roasted in the back room, baked from 6 a.m.",
+    "address": "208 Kiln St, Portland OR",
+    "hours": "Daily 7:00–15:00",
+    "website": "kilnstreet.example"
+  },
+  "currency": "USD",
+  "locale": "en-US",
+  "languages": ["en"],
+  "theme": "roast",
+  "layout": { "columns": 2, "paper": "letter" },
+  "sections": [
+    {
+      "title": "Espresso",
+      "note": "House blend: Huila, Colombia + Guji, Ethiopia",
+      "items": [
+        { "name": "Espresso", "price": 3.5 },
+        { "name": "Cortado", "description": "Equal parts espresso and steamed milk", "price": 4.25, "allergens": ["milk"] },
+        { "name": "Flat white", "variants": [{ "label": "8 oz", "price": 4.75 }, { "label": "12 oz", "price": 5.5 }], "allergens": ["milk"] },
+        { "name": "Latte", "variants": [{ "label": "12 oz", "price": 5.5 }, { "label": "16 oz", "price": 6.25 }], "allergens": ["milk"] },
+        { "name": "Oat milk", "description": "Add to any drink", "price": 0.75, "dietary": ["vegan"] }
+      ]
+    },
+    {
+      "title": "Filter",
+      "note": "Brewed to order on a flat-bottom dripper",
+      "items": [
+        { "name": "Rotating single origin", "description": "Ask the bar what is on today", "variants": [{ "label": "Cup", "price": 5 }, { "label": "Carafe for two", "price": 9 }] },
+        { "name": "Kenya Kiambu AA", "description": "Blackcurrant, grapefruit, cane sugar", "price": 6.5, "special": true, "badge": "Roasted this week" },
+        { "name": "Cold brew", "description": "Steeped 18 hours, served over ice", "price": 5.25, "dietary": ["vegan"] }
+      ]
+    },
+    {
+      "title": "Not coffee",
+      "items": [
+        { "name": "Hojicha latte", "description": "Roasted green tea, steamed milk", "price": 5.5, "allergens": ["milk"] },
+        { "name": "Drinking chocolate", "description": "70% Peruvian chocolate, whole milk", "price": 5.75, "allergens": ["milk"] },
+        { "name": "Loose-leaf tea", "description": "Earl grey, chamomile or sencha", "price": 4 }
+      ]
+    },
+    {
+      "title": "Bakery",
+      "items": [
+        { "name": "Butter croissant", "price": 4.5, "allergens": ["gluten", "milk", "eggs"], "dietary": ["vegetarian"] },
+        { "name": "Cardamom bun", "description": "Laminated dough, cardamom sugar", "price": 5, "allergens": ["gluten", "milk", "eggs"], "dietary": ["vegetarian"] },
+        { "name": "Olive oil cake", "description": "Orange, almond, gluten-free", "price": 4.75, "allergens": ["eggs", "nuts"], "dietary": ["vegetarian", "gluten-free"] },
+        { "name": "Miso chocolate cookie", "price": 3.75, "allergens": ["gluten", "milk", "eggs", "soy"], "dietary": ["vegetarian"] }
+      ]
+    },
+    {
+      "title": "Breakfast",
+      "note": "Until 11:30",
+      "items": [
+        { "name": "Seeded toast", "description": "House sourdough, cultured butter, jam", "price": 7, "allergens": ["gluten", "milk", "sesame"], "dietary": ["vegetarian"] },
+        { "name": "Soft eggs", "description": "Two eggs, chili crisp, scallion, toast", "price": 12, "allergens": ["gluten", "eggs", "soy", "sesame"], "dietary": ["spicy"] },
+        { "name": "Yogurt bowl", "description": "Greek yogurt, granola, poached rhubarb", "price": 10, "allergens": ["milk", "gluten", "nuts"], "dietary": ["vegetarian"] }
+      ]
+    }
+  ],
+  "footnotes": [
+    "We roast every Tuesday. Whole-bean bags at the counter.",
+    "Our bakery uses wheat, nuts, eggs, milk and sesame. Ask us before you order."
+  ]
+}

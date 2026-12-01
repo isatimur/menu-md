@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="menu-md">
+<title>Kiln Street · Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&amp;family=DM+Mono:wght@300;400;500&amp;display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}
+ul{list-style:none}
+body{background:var(--paper);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;text-rendering:optimizeLegibility;font-kerning:normal;-webkit-font-smoothing:antialiased}
+.mark{display:none}
+.venue-name{font-size:var(--name-size,3.5em);overflow-wrap:break-word;text-wrap:balance}
+.tagline,.section-title,.item-desc{text-wrap:pretty}
+.item-head{display:flex;align-items:baseline;gap:.5em}
+.item-name{flex:0 1 auto;font-size:1em}
+.leader{flex:1 1 1em;min-width:1em;height:0}
+.price{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}
+.marks{white-space:nowrap}
+.diet{display:inline-block;font-size:.6em;line-height:1.35;letter-spacing:.04em;margin-left:.4em;vertical-align:.2em;font-style:normal}
+abbr.diet{text-decoration:none;cursor:help}
+.diet-spicy svg{width:1.5em;height:1.5em;vertical-align:-.35em}
+.alg{font-size:.62em;margin-left:.3em;vertical-align:.45em;line-height:0;letter-spacing:.02em;font-style:normal}
+.variants{display:flex;flex-wrap:wrap;gap:.1em 1.1em;margin-top:.15em}
+.variant{white-space:nowrap}
+.v-price{margin-left:.35em;font-variant-numeric:tabular-nums lining-nums}
+.badge{font-style:normal}
+.legend{display:flex;flex-wrap:wrap;gap:.1em .9em;margin:.2em 0 .45em}
+.legend li{white-space:nowrap}
+.legend-title{margin-right:.2em}
+.footnotes p+p{margin-top:.2em}
+.info{margin-top:.45em}
+.colophon-row{display:flex;gap:1.4em;align-items:flex-end}
+.colophon-text{flex:1 1 auto;min-width:0}
+.qr{flex:none;width:21mm;text-align:center;font-size:.72em;line-height:1.2}
+.qr-tile{background:#fff;padding:1mm;display:block}
+.qr-svg{display:block;width:100%;height:auto}
+.qr figcaption{margin-top:.35em}
+
+body.print{background:#6f6d68}
+.paper-a4{--pw:210mm;--ph:297mm}
+.paper-letter{--pw:215.9mm;--ph:279.4mm}
+.sheet{position:relative;width:var(--pw);height:var(--ph);margin:10mm auto;overflow:hidden;background-color:var(--paper);box-shadow:0 8px 34px rgba(0,0,0,.4)}
+.sheet-inner{position:absolute;inset:var(--margin,15mm);overflow:hidden}
+.flow{min-height:100%;display:flex;flex-direction:column;font-size:calc(var(--base,10pt) * var(--scale,1))}
+.flow>.sections{flex:1 0 auto}
+.cols-2 .print-sections{column-count:2;column-gap:var(--col-gap,9mm)}
+.cols-1 .print-sections{display:flex;flex-direction:column;justify-content:center}
+.print .section-head{break-inside:avoid;break-after:avoid}
+.print .item{break-inside:avoid}
+.print .colophon{margin-top:1em;break-inside:avoid}
+.masthead-small{margin-bottom:1em}
+.masthead-small .venue-name{font-size:calc(var(--name-size,3.5em) * .45)}
+@media print{
+  body.print{background:none}
+  .sheet{margin:0;box-shadow:none;break-after:page}
+  .sheet:last-of-type{break-after:auto}
+}
+
+body.web{font-size:16px;min-height:100vh}
+.web .w-wrap{max-width:640px;margin:0 auto;padding:28px 20px 64px;font-size:17px}
+.web .masthead{margin-bottom:1.2em}
+.web .venue-name{font-size:min(calc(var(--name-size,3.5em) * .72),13vw)}
+.web .w-bar{position:sticky;top:0;z-index:5;display:flex;gap:.6rem;align-items:center;padding:.55rem 0;margin:0 0 .5rem;background:var(--paper);border-bottom:1px solid var(--rule)}
+.web .w-nav{display:flex;gap:.15rem;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;-webkit-mask:linear-gradient(90deg,#000 88%,transparent);mask:linear-gradient(90deg,#000 88%,transparent)}
+.web .w-nav::-webkit-scrollbar{display:none}
+.web .w-nav a{white-space:nowrap;padding:.45em .7em;text-decoration:none;color:inherit;border-radius:2em}
+.web .w-lang{display:flex;gap:.25rem;flex:none}
+.web .w-lang button{font:600 .72rem/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:.5em .6em;border:1px solid var(--rule);border-radius:2em;background:transparent;color:inherit;cursor:pointer}
+.web .section{padding-top:1.6em;scroll-margin-top:3.6rem}
+.web .item{margin:.3em 0;padding-top:.45em;padding-bottom:.45em}
+.web .alg-line{font-size:.78em;opacity:.8;margin-top:.2em}
+.web .colophon{margin-top:2.2em;padding-top:1em}
+.web a{color:inherit}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+.theme-roast{--paper:#f2f1ed;--ink:#141414;--muted:#66655f;--accent:#2b43d4;--rule:#141414;--base:9.8pt;--margin:14mm;--col-gap:9mm;--name-size:4.4em}
+.theme-roast .flow,.theme-roast .w-wrap{font-family:"Instrument Sans","Helvetica Neue",Arial,sans-serif;line-height:1.3}
+.theme-roast .sections{counter-reset:sec}
+.theme-roast .section{counter-increment:sec}
+.theme-roast .masthead{border-bottom:2px solid var(--ink);padding-bottom:.9em;margin-bottom:1.3em;display:grid;grid-template-columns:1fr auto;align-items:end;column-gap:1.5em}
+.theme-roast .kind{grid-column:1/-1;font-family:"DM Mono",ui-monospace,monospace;font-size:.78em;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.5em}
+.theme-roast .venue-name{font-weight:700;letter-spacing:-.045em;line-height:.88;text-transform:lowercase}
+.theme-roast .tagline{font-family:"DM Mono",ui-monospace,monospace;font-size:.8em;color:var(--muted);max-width:19em;text-align:right;text-wrap:balance}
+.theme-roast .ornament{display:none}
+.theme-roast .section{border-top:1px solid var(--ink);padding-top:.5em;margin-bottom:1.25em}
+.theme-roast .section-head{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.8em;margin-bottom:.25em}
+.theme-roast .section-title{font-weight:700;font-size:1.02em;letter-spacing:.05em;text-transform:uppercase}
+.theme-roast .section-title::before{content:counter(sec,decimal-leading-zero);font-family:"DM Mono",monospace;font-weight:400;color:var(--accent);margin-right:.75em}
+.theme-roast .section-alt{font-size:.85em;color:var(--muted)}
+.theme-roast .section-note{font-family:"DM Mono",monospace;font-size:.74em;color:var(--muted);flex-basis:100%;margin-top:.15em}
+.theme-roast .item{padding:.45em 0;border-bottom:1px solid rgba(20,20,20,.13)}
+.theme-roast .item:last-child{border-bottom:0}
+.theme-roast .item-name{font-weight:600;font-size:1em}
+.theme-roast .item-alt{font-size:.84em;color:var(--muted)}
+.theme-roast .price,.theme-roast .v-price{font-family:"DM Mono",ui-monospace,monospace;font-weight:500;font-size:.92em}
+.theme-roast .item-desc{font-size:.86em;color:var(--muted);margin-top:.1em}
+.theme-roast .variants{font-family:"DM Mono",monospace;font-size:.8em;margin-top:.2em}
+.theme-roast .v-label{color:var(--muted)}
+.theme-roast .diet{font-family:"DM Mono",monospace;border:1px solid currentColor;padding:0 .3em;color:var(--accent)}
+.theme-roast .diet-spicy{border:0}
+.theme-roast .alg{font-family:"DM Mono",monospace;color:var(--accent)}
+.theme-roast .item.special{background:var(--accent);color:#fff;padding:.55em .65em;border:0;margin:.25em 0}
+.theme-roast .item.special .item-desc,.theme-roast .item.special .v-label,.theme-roast .item.special .item-alt{color:rgba(255,255,255,.78)}
+.theme-roast .item.special .alg,.theme-roast .item.special .diet{color:#fff}
+.theme-roast .badge{font-family:"DM Mono",monospace;font-size:.68em;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.2em}
+.theme-roast .colophon{border-top:2px solid var(--ink);padding-top:.6em;font-size:.8em;color:var(--muted)}
+.theme-roast .legend-title{font-family:"DM Mono",monospace;font-size:.85em;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+.theme-roast .legend b{font-family:"DM Mono",monospace;color:var(--accent);font-weight:500}
+.theme-roast.web .masthead{grid-template-columns:1fr}
+.theme-roast .w-bar{border-bottom:0}
+.theme-roast.web .tagline{text-align:left;margin-top:.6em}
+.theme-roast .w-nav a{font-family:"DM Mono",monospace;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em}
+.theme-roast .w-nav a:hover,.theme-roast .w-nav a:focus-visible{color:var(--accent)}
+.theme-roast .w-lang button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+</style>
+</head>
+<body class="mm web theme-roast">
+<div class="w-wrap">
+<header class="masthead">
+<div class="mark" aria-hidden="true">K</div>
+<p class="kind">Coffee · Bakery</p>
+<h1 class="venue-name">Kiln Street</h1>
+<p class="tagline">Light-roasted in the back room, baked from 6 a.m.</p>
+<div class="ornament" aria-hidden="true"></div>
+</header>
+<div class="w-bar"><nav class="w-nav" aria-label="Menu"><a href="#s-1">Espresso</a><a href="#s-2">Filter</a><a href="#s-3">Not coffee</a><a href="#s-4">Bakery</a><a href="#s-5">Breakfast</a></nav></div>
+<main class="sections">
+<section class="section" id="s-1">
+<header class="section-head"><h2 class="section-title">Espresso</h2><p class="section-note">House blend: Huila, Colombia + Guji, Ethiopia</p></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Espresso<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$3.50</span></div>
+
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Cortado<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$4.25</span></div>
+<p class="item-desc">Equal parts espresso and steamed milk</p><p class="alg-line">Contains: milk</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Flat white<span class="marks"></span></h3></div>
+<p class="variants"><span class="variant"><span class="v-label">8 oz</span><span class="v-price">$4.75</span></span><span class="variant"><span class="v-label">12 oz</span><span class="v-price">$5.50</span></span></p><p class="alg-line">Contains: milk</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Latte<span class="marks"></span></h3></div>
+<p class="variants"><span class="variant"><span class="v-label">12 oz</span><span class="v-price">$5.50</span></span><span class="variant"><span class="v-label">16 oz</span><span class="v-price">$6.25</span></span></p><p class="alg-line">Contains: milk</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Oat milk<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$0.75</span></div>
+<p class="item-desc">Add to any drink</p>
+</article>
+</section>
+<section class="section" id="s-2">
+<header class="section-head"><h2 class="section-title">Filter</h2><p class="section-note">Brewed to order on a flat-bottom dripper</p></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Rotating single origin<span class="marks"></span></h3></div>
+<p class="item-desc">Ask the bar what is on today</p><p class="variants"><span class="variant"><span class="v-label">Cup</span><span class="v-price">$5.00</span></span><span class="variant"><span class="v-label">Carafe for two</span><span class="v-price">$9.00</span></span></p>
+</article>
+<article class="item special">
+<p class="badge">Roasted this week</p><div class="item-head"><h3 class="item-name">Kenya Kiambu AA<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$6.50</span></div>
+<p class="item-desc">Blackcurrant, grapefruit, cane sugar</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Cold brew<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$5.25</span></div>
+<p class="item-desc">Steeped 18 hours, served over ice</p>
+</article>
+</section>
+<section class="section" id="s-3">
+<header class="section-head"><h2 class="section-title">Not coffee</h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Hojicha latte<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$5.50</span></div>
+<p class="item-desc">Roasted green tea, steamed milk</p><p class="alg-line">Contains: milk</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Drinking chocolate<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$5.75</span></div>
+<p class="item-desc">70% Peruvian chocolate, whole milk</p><p class="alg-line">Contains: milk</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Loose-leaf tea<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$4.00</span></div>
+<p class="item-desc">Earl grey, chamomile or sencha</p>
+</article>
+</section>
+<section class="section" id="s-4">
+<header class="section-head"><h2 class="section-title">Bakery</h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Butter croissant<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$4.50</span></div>
+<p class="alg-line">Contains: gluten, eggs, milk</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Cardamom bun<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$5.00</span></div>
+<p class="item-desc">Laminated dough, cardamom sugar</p><p class="alg-line">Contains: gluten, eggs, milk</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Olive oil cake<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$4.75</span></div>
+<p class="item-desc">Orange, almond, gluten-free</p><p class="alg-line">Contains: eggs, tree nuts</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Miso chocolate cookie<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$3.75</span></div>
+<p class="alg-line">Contains: gluten, eggs, soy, milk</p>
+</article>
+</section>
+<section class="section" id="s-5">
+<header class="section-head"><h2 class="section-title">Breakfast</h2><p class="section-note">Until 11:30</p></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Seeded toast<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$7.00</span></div>
+<p class="item-desc">House sourdough, cultured butter, jam</p><p class="alg-line">Contains: gluten, milk, sesame</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Soft eggs<span class="marks"><span class="diet diet-spicy" title="Spicy" role="img" aria-label="Spicy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.2c.5-.4 1.3-.2 1.5.4.2.5 0 1-.4 1.3.9.4 1.6 1.2 1.9 2.2.5 1.7-.2 3.6-1.2 5.5-2.4 4.7-6.9 9-12.1 9.9-1.3.2-2.6-.3-3-1.3-.3-.7 0-1.4.7-1.8 3.4-1.9 5.5-4.7 7-7.7.8-1.6 1.8-3.6 3.6-4.3.6-.3 1.2-.4 1.8-.3-.2-1.3.2-3.1.2-3.9z"/></svg></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$12.00</span></div>
+<p class="item-desc">Two eggs, chili crisp, scallion, toast</p><p class="alg-line">Contains: gluten, eggs, soy, sesame</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Yogurt bowl<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">$10.00</span></div>
+<p class="item-desc">Greek yogurt, granola, poached rhubarb</p><p class="alg-line">Contains: gluten, milk, tree nuts</p>
+</article>
+</section>
+</main>
+<footer class="colophon"><div class="colophon-row"><div class="colophon-text"><ul class="legend legend-dietary"><li class="legend-title">Dietary</li><li><span class="diet diet-vegan">VG</span> Vegan</li><li><span class="diet diet-vegetarian">V</span> Vegetarian</li><li><span class="diet diet-gluten-free">GF</span> Gluten-free</li><li><span class="diet diet-spicy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.2c.5-.4 1.3-.2 1.5.4.2.5 0 1-.4 1.3.9.4 1.6 1.2 1.9 2.2.5 1.7-.2 3.6-1.2 5.5-2.4 4.7-6.9 9-12.1 9.9-1.3.2-2.6-.3-3-1.3-.3-.7 0-1.4.7-1.8 3.4-1.9 5.5-4.7 7-7.7.8-1.6 1.8-3.6 3.6-4.3.6-.3 1.2-.4 1.8-.3-.2-1.3.2-3.1.2-3.9z"/></svg></span> Spicy</li></ul>
+<div class="footnotes"><p>We roast every Tuesday. Whole-bean bags at the counter.</p><p>Our bakery uses wheat, nuts, eggs, milk and sesame. Ask us before you order.</p></div>
+<p class="info">208 Kiln St, Portland OR · Daily 7:00–15:00 · kilnstreet.example</p></div></div></footer>
+</div>
+
+</body>
+</html>

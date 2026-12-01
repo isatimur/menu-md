@@ -1,0 +1,48 @@
+{
+  "name": "menu-md",
+  "version": "0.1.0",
+  "description": "Turn rough notes into a print-ready menu and a mobile web menu. An agent skill with a zero-dependency renderer.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Timur Isachenko (https://github.com/isatimur)",
+  "homepage": "https://isatimur.github.io/menu-md/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isatimur/menu-md.git"
+  },
+  "keywords": [
+    "menu",
+    "restaurant",
+    "cafe",
+    "bar",
+    "print",
+    "allergens",
+    "agent-skill",
+    "claude-code"
+  ],
+  "bin": {
+    "menu-md": "bin/menu-md.mjs"
+  },
+  "exports": {
+    ".": "./lib/index.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "schema",
+    "SKILL.md",
+    "references",
+    "examples"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build:site": "node scripts/build-site.mjs",
+    "check:print": "node scripts/check-print.mjs"
+  },
+  "devDependencies": {
+    "jsqr": "^1.4.0"
+  }
+}

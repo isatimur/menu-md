@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "menu-md",
+  "displayName": "menu-md",
+  "version": "0.1.0",
+  "description": "Turn rough notes into a print-ready menu (A4 or US Letter) and a mobile web menu. Five themes, the 14 EU allergens, prices in any currency, two languages, QR code.",
+  "author": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "homepage": "https://isatimur.github.io/menu-md/",
+  "repository": "https://github.com/isatimur/menu-md",
+  "license": "MIT",
+  "keywords": [
+    "menu",
+    "restaurant",
+    "cafe",
+    "bar",
+    "print",
+    "allergens",
+    "qr-menu",
+    "claude-skill",
+    "ai-agent"
+  ]
+}

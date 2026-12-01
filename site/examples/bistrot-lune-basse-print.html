@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="menu-md">
+<title>Bistrot Lune Basse · Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredericka+the+Great&amp;family=Caveat:wght@500;700&amp;family=Kalam:wght@300;400;700&amp;display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}
+ul{list-style:none}
+body{background:var(--paper);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;text-rendering:optimizeLegibility;font-kerning:normal;-webkit-font-smoothing:antialiased}
+.mark{display:none}
+.venue-name{font-size:var(--name-size,3.5em);overflow-wrap:break-word;text-wrap:balance}
+.tagline,.section-title,.item-desc{text-wrap:pretty}
+.item-head{display:flex;align-items:baseline;gap:.5em}
+.item-name{flex:0 1 auto;font-size:1em}
+.leader{flex:1 1 1em;min-width:1em;height:0}
+.price{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}
+.marks{white-space:nowrap}
+.diet{display:inline-block;font-size:.6em;line-height:1.35;letter-spacing:.04em;margin-left:.4em;vertical-align:.2em;font-style:normal}
+abbr.diet{text-decoration:none;cursor:help}
+.diet-spicy svg{width:1.5em;height:1.5em;vertical-align:-.35em}
+.alg{font-size:.62em;margin-left:.3em;vertical-align:.45em;line-height:0;letter-spacing:.02em;font-style:normal}
+.variants{display:flex;flex-wrap:wrap;gap:.1em 1.1em;margin-top:.15em}
+.variant{white-space:nowrap}
+.v-price{margin-left:.35em;font-variant-numeric:tabular-nums lining-nums}
+.badge{font-style:normal}
+.legend{display:flex;flex-wrap:wrap;gap:.1em .9em;margin:.2em 0 .45em}
+.legend li{white-space:nowrap}
+.legend-title{margin-right:.2em}
+.footnotes p+p{margin-top:.2em}
+.info{margin-top:.45em}
+.colophon-row{display:flex;gap:1.4em;align-items:flex-end}
+.colophon-text{flex:1 1 auto;min-width:0}
+.qr{flex:none;width:21mm;text-align:center;font-size:.72em;line-height:1.2}
+.qr-tile{background:#fff;padding:1mm;display:block}
+.qr-svg{display:block;width:100%;height:auto}
+.qr figcaption{margin-top:.35em}
+
+body.print{background:#6f6d68}
+.paper-a4{--pw:210mm;--ph:297mm}
+.paper-letter{--pw:215.9mm;--ph:279.4mm}
+.sheet{position:relative;width:var(--pw);height:var(--ph);margin:10mm auto;overflow:hidden;background-color:var(--paper);box-shadow:0 8px 34px rgba(0,0,0,.4)}
+.sheet-inner{position:absolute;inset:var(--margin,15mm);overflow:hidden}
+.flow{min-height:100%;display:flex;flex-direction:column;font-size:calc(var(--base,10pt) * var(--scale,1))}
+.flow>.sections{flex:1 0 auto}
+.cols-2 .print-sections{column-count:2;column-gap:var(--col-gap,9mm)}
+.cols-1 .print-sections{display:flex;flex-direction:column;justify-content:center}
+.print .section-head{break-inside:avoid;break-after:avoid}
+.print .item{break-inside:avoid}
+.print .colophon{margin-top:1em;break-inside:avoid}
+.masthead-small{margin-bottom:1em}
+.masthead-small .venue-name{font-size:calc(var(--name-size,3.5em) * .45)}
+@media print{
+  body.print{background:none}
+  .sheet{margin:0;box-shadow:none;break-after:page}
+  .sheet:last-of-type{break-after:auto}
+}
+
+body.web{font-size:16px;min-height:100vh}
+.web .w-wrap{max-width:640px;margin:0 auto;padding:28px 20px 64px;font-size:17px}
+.web .masthead{margin-bottom:1.2em}
+.web .venue-name{font-size:min(calc(var(--name-size,3.5em) * .72),13vw)}
+.web .w-bar{position:sticky;top:0;z-index:5;display:flex;gap:.6rem;align-items:center;padding:.55rem 0;margin:0 0 .5rem;background:var(--paper);border-bottom:1px solid var(--rule)}
+.web .w-nav{display:flex;gap:.15rem;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;-webkit-mask:linear-gradient(90deg,#000 88%,transparent);mask:linear-gradient(90deg,#000 88%,transparent)}
+.web .w-nav::-webkit-scrollbar{display:none}
+.web .w-nav a{white-space:nowrap;padding:.45em .7em;text-decoration:none;color:inherit;border-radius:2em}
+.web .w-lang{display:flex;gap:.25rem;flex:none}
+.web .w-lang button{font:600 .72rem/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:.5em .6em;border:1px solid var(--rule);border-radius:2em;background:transparent;color:inherit;cursor:pointer}
+.web .section{padding-top:1.6em;scroll-margin-top:3.6rem}
+.web .item{margin:.3em 0;padding-top:.45em;padding-bottom:.45em}
+.web .alg-line{font-size:.78em;opacity:.8;margin-top:.2em}
+.web .colophon{margin-top:2.2em;padding-top:1em}
+.web a{color:inherit}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+.theme-chalk{--paper:#1d2420;--ink:#f1efe6;--muted:#c3c7bb;--accent:#f3d27a;--accent2:#ef9a86;--rule:rgba(241,239,230,.3);--base:10.5pt;--margin:15mm;--col-gap:11mm;--name-size:4.1em}
+.theme-chalk .sheet,body.web.theme-chalk{background-color:#1d2420;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(120% 80% at 30% 12%,#2d3832 0%,#1d2420 55%,#151a17 100%)}
+.theme-chalk .sheet::before{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;border:5.5mm solid #6a4628;box-shadow:inset 0 0 0 .7mm #3b2614,inset 0 0 8mm rgba(0,0,0,.55);background:none}
+.theme-chalk .flow,.theme-chalk .w-wrap{font-family:"Kalam","Segoe Print","Comic Sans MS",cursive;font-weight:300;line-height:1.3}
+.theme-chalk .masthead{text-align:center;margin-bottom:1.3em}
+.theme-chalk .kind{font-family:"Caveat",cursive;font-weight:700;font-size:1.55em;color:var(--accent2);display:inline-block;transform:rotate(-2deg)}
+.theme-chalk .venue-name{font-family:"Fredericka the Great",Georgia,serif;font-weight:400;line-height:1;text-shadow:0 0 1px rgba(255,255,255,.45),0 0 9px rgba(255,255,255,.07)}
+.theme-chalk .tagline{font-size:1.05em;color:var(--muted);margin-top:.35em}
+.theme-chalk .ornament{height:1em;width:11em;margin:.55em auto 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 14'%3E%3Cpath d='M3 8c18-9 30 8 48 0s30-9 48 0 30 9 48 0 32-8 50 0' fill='none' stroke='%23f1efe6' stroke-width='2.2' stroke-linecap='round' opacity='.75'/%3E%3C/svg%3E") center/contain no-repeat}
+.theme-chalk .section{margin-bottom:1.25em}
+.theme-chalk .section-head{margin-bottom:.35em}
+.theme-chalk .section-title{font-family:"Caveat",cursive;font-weight:700;font-size:2.05em;line-height:1.1;color:var(--accent);display:inline-block;padding-bottom:.12em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 8' preserveAspectRatio='none'%3E%3Cpath d='M2 5.5C30 2 70 2.5 118 4.5' fill='none' stroke='%23f3d27a' stroke-width='2.4' stroke-linecap='round' opacity='.8'/%3E%3C/svg%3E") left bottom/100% .28em no-repeat}
+.theme-chalk .section-alt{font-family:"Caveat",cursive;font-size:1.2em;color:var(--muted)}
+.theme-chalk .section-note{font-size:.88em;color:var(--muted)}
+.theme-chalk .item{margin:.42em 0}
+.theme-chalk .item-name{font-weight:700;font-size:1.05em}
+.theme-chalk .item-alt{font-size:.88em;color:var(--muted);font-style:italic}
+.theme-chalk .leader{border-bottom:2px dotted rgba(241,239,230,.38);transform:translateY(-.28em)}
+.theme-chalk .price,.theme-chalk .v-price{font-family:"Caveat",cursive;font-weight:700;font-size:1.4em;line-height:1;color:var(--accent)}
+.theme-chalk .v-price{font-size:1.2em}
+.theme-chalk .item-desc{font-size:.9em;color:var(--muted)}
+.theme-chalk .variants{font-size:.92em}
+.theme-chalk .diet{border:1.2px solid currentColor;border-radius:1em;padding:0 .4em;color:#b9e0a5}
+.theme-chalk .diet-spicy{border:0;color:var(--accent2)}
+.theme-chalk .alg{color:var(--accent2)}
+.theme-chalk .item.special{border:1.6px dashed var(--accent2);border-radius:255px 14px 225px 14px/14px 225px 14px 255px;padding:.45em .7em .55em;margin:.7em 0}
+.theme-chalk .badge{font-family:"Caveat",cursive;font-weight:700;font-size:1.25em;color:var(--accent2);display:inline-block;transform:rotate(-2deg)}
+.theme-chalk .colophon{border-top:1.5px dashed var(--rule);padding-top:.7em;font-size:.84em;color:var(--muted)}
+.theme-chalk .legend-title{font-family:"Caveat",cursive;font-weight:700;font-size:1.3em;color:var(--accent)}
+.theme-chalk .legend b{color:var(--accent2)}
+.theme-chalk .qr-tile{border-radius:2mm}
+.theme-chalk .w-bar{background:rgba(29,36,32,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-color:var(--rule)}
+.theme-chalk .w-nav a{font-family:"Caveat",cursive;font-weight:700;font-size:1.25rem}
+.theme-chalk .w-nav a:hover,.theme-chalk .w-nav a:focus-visible{color:var(--accent)}
+.theme-chalk .w-lang button[aria-pressed=true]{background:var(--accent);color:#1d2420}
+@page{size:A4;margin:0}</style>
+</head>
+<body class="mm print theme-chalk paper-a4 cols-2">
+<div class="sheet" data-page="1"><div class="sheet-inner"><div class="flow">
+<header class="masthead">
+<div class="mark" aria-hidden="true">B</div>
+<p class="kind">Ce soir</p>
+<h1 class="venue-name">Bistrot Lune Basse</h1>
+<p class="tagline">Market cooking, natural wine, a long zinc bar</p>
+<div class="ornament" aria-hidden="true"></div>
+</header>
+<main class="sections print-sections">
+<section class="section" id="s-1">
+<header class="section-head"><h2 class="section-title">To start</h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Gougères<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><sup class="alg" title="Contains: Gluten, Eggs, Milk">1·3·7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">7 €</span></div>
+<p class="item-desc">Warm Comté choux puffs, four pieces</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Leeks vinaigrette<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Eggs, Tree nuts, Mustard">3·8·10</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">11 €</span></div>
+<p class="item-desc">Soft-boiled egg, hazelnuts, chives</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Pâté en croûte<span class="marks"><sup class="alg" title="Contains: Gluten, Eggs, Tree nuts, Sulphites">1·3·8·12</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">14 €</span></div>
+<p class="item-desc">Pork, duck and pistachio, cornichons</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Six oysters<span class="marks"><sup class="alg" title="Contains: Sulphites, Molluscs">12·14</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">19 €</span></div>
+<p class="item-desc">Marennes-Oléron no. 3, shallot vinegar</p>
+</article>
+</section>
+<section class="section" id="s-2">
+<header class="section-head"><h2 class="section-title">Mains</h2></header>
+<article class="item special">
+<p class="badge">Tonight only</p><div class="item-head"><h3 class="item-name">Quenelle de brochet<span class="marks"><sup class="alg" title="Contains: Gluten, Crustaceans, Eggs, Fish, Milk">1·2·3·4·7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">24 €</span></div>
+<p class="item-desc">Pike dumpling baked in Nantua sauce</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Steak frites<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Milk">7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">27 €</span></div>
+<p class="item-desc">Hanger steak, shallot butter, hand-cut fries</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Roast hake<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Fish, Milk, Sulphites">4·7·12</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">25 €</span></div>
+<p class="item-desc">Beurre blanc, spinach, crushed potatoes</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Lentilles du Puy<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Celery, Mustard">9·10</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">19 €</span></div>
+<p class="item-desc">Braised lentils, roast carrots, salsa verde</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Duck leg confit<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Tree nuts, Mustard">8·10</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">26 €</span></div>
+<p class="item-desc">Sarladaise potatoes, frisée, walnut dressing</p>
+</article>
+</section>
+<section class="section" id="s-3">
+<header class="section-head"><h2 class="section-title">Cheese</h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Saint-Marcellin<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><sup class="alg" title="Contains: Gluten, Milk">1·7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9 €</span></div>
+<p class="item-desc">Baked in its crock, toasted country bread</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Three cheeses<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><sup class="alg" title="Contains: Milk">7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">14 €</span></div>
+<p class="item-desc">From Mons, the affineur&#39;s choice</p>
+</article>
+</section>
+<section class="section" id="s-4">
+<header class="section-head"><h2 class="section-title">Desserts</h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Tarte aux pralines roses<span class="marks"><sup class="alg" title="Contains: Gluten, Eggs, Milk, Tree nuts">1·3·7·8</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">10 €</span></div>
+<p class="item-desc">Lyon&#39;s pink praline tart, crème fraîche</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Mousse au chocolat<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Eggs, Milk">3·7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9 €</span></div>
+<p class="item-desc">Served from the bowl, as much as you like</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Poached pear<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Sulphites">12</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9 €</span></div>
+<p class="item-desc">Red wine, cinnamon, sorbet</p>
+</article>
+</section>
+<section class="section" id="s-5">
+<header class="section-head"><h2 class="section-title">Wine by the glass</h2><p class="section-note">12 cl glass or 50 cl pot lyonnais</p></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Beaujolais, Morgon 2023<span class="marks"><sup class="alg" title="Contains: Sulphites">12</sup></span></h3></div>
+<p class="variants"><span class="variant"><span class="v-label">Glass</span><span class="v-price">8 €</span></span><span class="variant"><span class="v-label">Pot</span><span class="v-price">29 €</span></span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Côtes du Rhône, Grenache 2022<span class="marks"><sup class="alg" title="Contains: Sulphites">12</sup></span></h3></div>
+<p class="variants"><span class="variant"><span class="v-label">Glass</span><span class="v-price">7 €</span></span><span class="variant"><span class="v-label">Pot</span><span class="v-price">26 €</span></span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Mâcon-Villages, Chardonnay 2023<span class="marks"><sup class="alg" title="Contains: Sulphites">12</sup></span></h3></div>
+<p class="variants"><span class="variant"><span class="v-label">Glass</span><span class="v-price">8 €</span></span><span class="variant"><span class="v-label">Pot</span><span class="v-price">30 €</span></span></p>
+</article>
+</section>
+</main>
+<footer class="colophon"><div class="colophon-row"><div class="colophon-text"><ul class="legend legend-allergens"><li class="legend-title">Allergens</li><li><b>1</b> Gluten</li><li><b>2</b> Crustaceans</li><li><b>3</b> Eggs</li><li><b>4</b> Fish</li><li><b>7</b> Milk</li><li><b>8</b> Tree nuts</li><li><b>9</b> Celery</li><li><b>10</b> Mustard</li><li><b>12</b> Sulphites</li><li><b>14</b> Molluscs</li></ul>
+<ul class="legend legend-dietary"><li class="legend-title">Dietary</li><li><span class="diet diet-vegan">VG</span> Vegan</li><li><span class="diet diet-vegetarian">V</span> Vegetarian</li><li><span class="diet diet-gluten-free">GF</span> Gluten-free</li></ul>
+<div class="footnotes"><p>Service is included. Tap water is free; just ask.</p><p>Tell us about any allergy before you order. Our kitchen handles all 14 allergens.</p></div>
+<p class="info">14 rue des Tanneurs, Lyon · +33 4 00 00 00 00 · Tue–Sat, 18:30–23:00</p></div><figure class="qr"><span class="qr-tile"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 37 37" shape-rendering="crispEdges" role="img" class="qr-svg"><title>https://lune-basse.example/menu</title><rect width="37" height="37" fill="#fff"/><path d="M4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM10 4h1v1h-1zM13 4h1v1h-1zM16 4h1v1h-1zM18 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM26 4h1v1h-1zM27 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM4 5h1v1h-1zM10 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM21 5h1v1h-1zM22 5h1v1h-1zM23 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM4 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM16 6h1v1h-1zM19 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM4 7h1v1h-1zM6 7h1v1h-1zM7 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM14 7h1v1h-1zM15 7h1v1h-1zM16 7h1v1h-1zM17 7h1v1h-1zM20 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM26 7h1v1h-1zM28 7h1v1h-1zM29 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM4 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM20 8h1v1h-1zM23 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM32 8h1v1h-1zM4 9h1v1h-1zM10 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM18 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM23 9h1v1h-1zM26 9h1v1h-1zM32 9h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM14 11h1v1h-1zM15 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM15 12h1v1h-1zM20 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM28 12h1v1h-1zM31 12h1v1h-1zM5 13h1v1h-1zM6 13h1v1h-1zM7 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM29 13h1v1h-1zM32 13h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM14 14h1v1h-1zM16 14h1v1h-1zM18 14h1v1h-1zM19 14h1v1h-1zM20 14h1v1h-1zM25 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM32 14h1v1h-1zM5 15h1v1h-1zM8 15h1v1h-1zM14 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM20 15h1v1h-1zM21 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM31 15h1v1h-1zM5 16h1v1h-1zM10 16h1v1h-1zM13 16h1v1h-1zM15 16h1v1h-1zM18 16h1v1h-1zM19 16h1v1h-1zM21 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM29 16h1v1h-1zM31 16h1v1h-1zM32 16h1v1h-1zM5 17h1v1h-1zM6 17h1v1h-1zM8 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM14 17h1v1h-1zM15 17h1v1h-1zM18 17h1v1h-1zM19 17h1v1h-1zM21 17h1v1h-1zM24 17h1v1h-1zM25 17h1v1h-1zM26 17h1v1h-1zM29 17h1v1h-1zM32 17h1v1h-1zM5 18h1v1h-1zM7 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM16 18h1v1h-1zM17 18h1v1h-1zM24 18h1v1h-1zM26 18h1v1h-1zM29 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM19 19h1v1h-1zM21 19h1v1h-1zM22 19h1v1h-1zM24 19h1v1h-1zM25 19h1v1h-1zM26 19h1v1h-1zM28 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM5 20h1v1h-1zM7 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM20 20h1v1h-1zM21 20h1v1h-1zM22 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM26 20h1v1h-1zM29 20h1v1h-1zM31 20h1v1h-1zM32 20h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM11 21h1v1h-1zM13 21h1v1h-1zM17 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM32 21h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM7 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM10 22h1v1h-1zM11 22h1v1h-1zM12 22h1v1h-1zM16 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM20 22h1v1h-1zM21 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM28 22h1v1h-1zM31 22h1v1h-1zM32 22h1v1h-1zM5 23h1v1h-1zM7 23h1v1h-1zM8 23h1v1h-1zM12 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM17 23h1v1h-1zM18 23h1v1h-1zM20 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM29 23h1v1h-1zM31 23h1v1h-1zM4 24h1v1h-1zM10 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM16 24h1v1h-1zM18 24h1v1h-1zM19 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM12 25h1v1h-1zM15 25h1v1h-1zM18 25h1v1h-1zM19 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM30 25h1v1h-1zM31 25h1v1h-1zM32 25h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM15 26h1v1h-1zM17 26h1v1h-1zM23 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM31 26h1v1h-1zM32 26h1v1h-1zM4 27h1v1h-1zM10 27h1v1h-1zM13 27h1v1h-1zM14 27h1v1h-1zM19 27h1v1h-1zM20 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM29 27h1v1h-1zM32 27h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM15 28h1v1h-1zM21 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM31 28h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM7 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM13 29h1v1h-1zM15 29h1v1h-1zM16 29h1v1h-1zM17 29h1v1h-1zM20 29h1v1h-1zM21 29h1v1h-1zM24 29h1v1h-1zM28 29h1v1h-1zM30 29h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM7 30h1v1h-1zM8 30h1v1h-1zM10 30h1v1h-1zM12 30h1v1h-1zM18 30h1v1h-1zM20 30h1v1h-1zM24 30h1v1h-1zM25 30h1v1h-1zM27 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM32 30h1v1h-1zM4 31h1v1h-1zM10 31h1v1h-1zM13 31h1v1h-1zM20 31h1v1h-1zM21 31h1v1h-1zM22 31h1v1h-1zM24 31h1v1h-1zM25 31h1v1h-1zM27 31h1v1h-1zM31 31h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM7 32h1v1h-1zM8 32h1v1h-1zM9 32h1v1h-1zM10 32h1v1h-1zM12 32h1v1h-1zM13 32h1v1h-1zM15 32h1v1h-1zM16 32h1v1h-1zM17 32h1v1h-1zM19 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM23 32h1v1h-1zM24 32h1v1h-1zM25 32h1v1h-1zM27 32h1v1h-1zM31 32h1v1h-1zM32 32h1v1h-1z" fill="#111"/></svg></span><figcaption>Scan for the menu on your phone</figcaption></figure></div></footer>
+</div></div></div>
+<script>(function(){
+var root=document.documentElement;
+function fits(){var s=document.querySelectorAll('.sheet-inner'),ok=true;for(var i=0;i<s.length;i++){var f=s[i].firstElementChild;f.style.minHeight='0';
+var h=Math.max(f.scrollHeight,f.offsetHeight);if(h>s[i].clientHeight||s[i].scrollWidth>s[i].clientWidth+1)ok=false;f.style.minHeight='';}return ok;}
+function set(v){root.style.setProperty('--scale',v.toFixed(3));}
+function fit(){var lo=0.45,hi=1.2;set(hi);if(fits()){done(hi);return;}set(lo);if(!fits()){done(lo);return;}
+for(var i=0;i<16;i++){var mid=(lo+hi)/2;set(mid);if(fits())lo=mid;else hi=mid;}set(lo);done(lo);}
+function done(v){root.dataset.scale=v.toFixed(3);root.dataset.fit=fits()?'ok':'overflow';}
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(fit);
+})();</script>
+</body>
+</html>

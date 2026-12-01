@@ -1,0 +1,56 @@
+{
+  "$schema": "../schema/menu.schema.json",
+  "venue": {
+    "name": "The Brass Heron",
+    "kind": "Cocktail bar",
+    "tagline": "Stirred, shaken and poured since dusk",
+    "address": "Lower level, 9 Fenwick Arcade, Chicago",
+    "hours": "Wed–Sun, 17:00–01:00"
+  },
+  "currency": "USD",
+  "locale": "en-US",
+  "languages": ["en"],
+  "theme": "deco",
+  "layout": { "columns": 1, "paper": "letter" },
+  "sections": [
+    {
+      "title": "House cocktails",
+      "items": [
+        { "name": "Heron's Neck", "description": "London dry gin, fino sherry, pear, a drop of saline", "price": 17, "allergens": ["sulphites"], "special": true, "badge": "The signature" },
+        { "name": "Copper Lantern", "description": "Bourbon, roasted pineapple, allspice, lime", "price": 16 },
+        { "name": "Silk Stockings", "description": "Mezcal, cacao, cream, egg white, nutmeg", "price": 17, "allergens": ["milk", "eggs"] },
+        { "name": "Night Ferry", "description": "Aged rum, amaro, black walnut, orange oil", "price": 18, "allergens": ["nuts"] },
+        { "name": "Velvet Hour", "description": "Vodka, raspberry, rose vermouth, sparkling wine", "price": 16, "allergens": ["sulphites"] }
+      ]
+    },
+    {
+      "title": "Classics, done right",
+      "items": [
+        { "name": "Martini", "description": "Gin or vodka, dry vermouth, lemon twist or olive", "price": 16, "allergens": ["sulphites"] },
+        { "name": "Old Fashioned", "description": "Rye, demerara, Angostura and orange bitters", "price": 16 },
+        { "name": "Sazerac", "description": "Cognac and rye, Peychaud's, absinthe rinse", "price": 18 },
+        { "name": "Clover Club", "description": "Gin, raspberry, lemon, egg white", "price": 15, "allergens": ["eggs"] }
+      ]
+    },
+    {
+      "title": "Zero proof",
+      "items": [
+        { "name": "Garden Telegram", "description": "Cucumber, verjus, dill, tonic", "price": 11, "allergens": ["sulphites"], "dietary": ["vegan"] },
+        { "name": "Smoke Signal", "description": "Lapsang tea, grapefruit, honey, soda", "price": 11 }
+      ]
+    },
+    {
+      "title": "From the kitchen",
+      "items": [
+        { "name": "Gilda", "description": "Anchovy, guindilla pepper, olive, on a pick", "price": 6, "allergens": ["fish"], "dietary": ["spicy", "gluten-free"] },
+        { "name": "Deviled eggs", "description": "Smoked paprika, crispy shallot", "price": 9, "allergens": ["eggs", "mustard"], "dietary": ["vegetarian"] },
+        { "name": "Caviar service", "description": "Kaluga caviar, blinis, crème fraîche", "priceNote": "Market price", "allergens": ["fish", "gluten", "milk", "eggs"] },
+        { "name": "Spiced nuts", "description": "Cashew, almond, pecan, rosemary", "price": 7, "allergens": ["nuts"], "dietary": ["vegan", "gluten-free"] }
+      ]
+    }
+  ],
+  "footnotes": [
+    "We check ID for guests who look under 35. Please drink responsibly.",
+    "Tell your bartender about any allergy."
+  ]
+}

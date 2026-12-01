@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="menu-md">
+<title>Lucciola · Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..800;1,6..96,400..800&amp;family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}
+ul{list-style:none}
+body{background:var(--paper);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;text-rendering:optimizeLegibility;font-kerning:normal;-webkit-font-smoothing:antialiased}
+.mark{display:none}
+.venue-name{font-size:var(--name-size,3.5em);overflow-wrap:break-word;text-wrap:balance}
+.tagline,.section-title,.item-desc{text-wrap:pretty}
+.item-head{display:flex;align-items:baseline;gap:.5em}
+.item-name{flex:0 1 auto;font-size:1em}
+.leader{flex:1 1 1em;min-width:1em;height:0}
+.price{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}
+.marks{white-space:nowrap}
+.diet{display:inline-block;font-size:.6em;line-height:1.35;letter-spacing:.04em;margin-left:.4em;vertical-align:.2em;font-style:normal}
+abbr.diet{text-decoration:none;cursor:help}
+.diet-spicy svg{width:1.5em;height:1.5em;vertical-align:-.35em}
+.alg{font-size:.62em;margin-left:.3em;vertical-align:.45em;line-height:0;letter-spacing:.02em;font-style:normal}
+.variants{display:flex;flex-wrap:wrap;gap:.1em 1.1em;margin-top:.15em}
+.variant{white-space:nowrap}
+.v-price{margin-left:.35em;font-variant-numeric:tabular-nums lining-nums}
+.badge{font-style:normal}
+.legend{display:flex;flex-wrap:wrap;gap:.1em .9em;margin:.2em 0 .45em}
+.legend li{white-space:nowrap}
+.legend-title{margin-right:.2em}
+.footnotes p+p{margin-top:.2em}
+.info{margin-top:.45em}
+.colophon-row{display:flex;gap:1.4em;align-items:flex-end}
+.colophon-text{flex:1 1 auto;min-width:0}
+.qr{flex:none;width:21mm;text-align:center;font-size:.72em;line-height:1.2}
+.qr-tile{background:#fff;padding:1mm;display:block}
+.qr-svg{display:block;width:100%;height:auto}
+.qr figcaption{margin-top:.35em}
+
+body.print{background:#6f6d68}
+.paper-a4{--pw:210mm;--ph:297mm}
+.paper-letter{--pw:215.9mm;--ph:279.4mm}
+.sheet{position:relative;width:var(--pw);height:var(--ph);margin:10mm auto;overflow:hidden;background-color:var(--paper);box-shadow:0 8px 34px rgba(0,0,0,.4)}
+.sheet-inner{position:absolute;inset:var(--margin,15mm);overflow:hidden}
+.flow{min-height:100%;display:flex;flex-direction:column;font-size:calc(var(--base,10pt) * var(--scale,1))}
+.flow>.sections{flex:1 0 auto}
+.cols-2 .print-sections{column-count:2;column-gap:var(--col-gap,9mm)}
+.cols-1 .print-sections{display:flex;flex-direction:column;justify-content:center}
+.print .section-head{break-inside:avoid;break-after:avoid}
+.print .item{break-inside:avoid}
+.print .colophon{margin-top:1em;break-inside:avoid}
+.masthead-small{margin-bottom:1em}
+.masthead-small .venue-name{font-size:calc(var(--name-size,3.5em) * .45)}
+@media print{
+  body.print{background:none}
+  .sheet{margin:0;box-shadow:none;break-after:page}
+  .sheet:last-of-type{break-after:auto}
+}
+
+body.web{font-size:16px;min-height:100vh}
+.web .w-wrap{max-width:640px;margin:0 auto;padding:28px 20px 64px;font-size:17px}
+.web .masthead{margin-bottom:1.2em}
+.web .venue-name{font-size:min(calc(var(--name-size,3.5em) * .72),13vw)}
+.web .w-bar{position:sticky;top:0;z-index:5;display:flex;gap:.6rem;align-items:center;padding:.55rem 0;margin:0 0 .5rem;background:var(--paper);border-bottom:1px solid var(--rule)}
+.web .w-nav{display:flex;gap:.15rem;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;-webkit-mask:linear-gradient(90deg,#000 88%,transparent);mask:linear-gradient(90deg,#000 88%,transparent)}
+.web .w-nav::-webkit-scrollbar{display:none}
+.web .w-nav a{white-space:nowrap;padding:.45em .7em;text-decoration:none;color:inherit;border-radius:2em}
+.web .w-lang{display:flex;gap:.25rem;flex:none}
+.web .w-lang button{font:600 .72rem/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:.5em .6em;border:1px solid var(--rule);border-radius:2em;background:transparent;color:inherit;cursor:pointer}
+.web .section{padding-top:1.6em;scroll-margin-top:3.6rem}
+.web .item{margin:.3em 0;padding-top:.45em;padding-bottom:.45em}
+.web .alg-line{font-size:.78em;opacity:.8;margin-top:.2em}
+.web .colophon{margin-top:2.2em;padding-top:1em}
+.web a{color:inherit}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+.theme-trattoria{--paper:#fcfbf8;--ink:#201b18;--muted:#5d554e;--accent:#1d4b35;--accent2:#b3261e;--rule:#1d4b35;--base:11pt;--margin:17mm;--col-gap:10mm;--name-size:4.3em}
+.theme-trattoria .sheet::before{content:"";position:absolute;inset:7mm;border:3px double var(--accent2);pointer-events:none}
+.theme-trattoria .flow,.theme-trattoria .w-wrap{font-family:"EB Garamond",Garamond,"Times New Roman",serif;line-height:1.28;font-variant-numeric:oldstyle-nums}
+.theme-trattoria .masthead{text-align:center;margin-bottom:1.4em}
+.theme-trattoria .kind{font-family:"Bodoni Moda",Didot,serif;font-weight:600;font-size:.82em;letter-spacing:.42em;text-transform:uppercase;color:var(--accent2);padding-left:.42em}
+.theme-trattoria .venue-name{font-family:"Bodoni Moda",Didot,serif;font-style:italic;font-weight:700;line-height:.98;color:var(--accent);margin-top:.12em}
+.theme-trattoria .tagline{font-style:italic;font-size:1.12em;color:var(--muted);margin-top:.4em}
+.theme-trattoria .ornament{width:8em;height:3px;margin:.9em auto 0;background:linear-gradient(90deg,var(--accent) 0 33.3%,#ddd6c8 33.3% 66.6%,var(--accent2) 66.6%)}
+.theme-trattoria .section{margin-bottom:1.35em;text-align:center}
+.theme-trattoria .section-head{margin-bottom:.6em}
+.theme-trattoria .section-title{font-family:"Bodoni Moda",Didot,serif;font-weight:600;font-size:1.02em;letter-spacing:.3em;text-transform:uppercase;color:var(--accent2);display:flex;align-items:center;justify-content:center;gap:.9em}
+.theme-trattoria.cols-2 .section-title{letter-spacing:.18em;gap:.6em}
+.theme-trattoria .section-title::before,.theme-trattoria .section-title::after{content:"";width:2.4em;height:1px;background:currentColor}
+.theme-trattoria .section-alt{font-family:"Bodoni Moda",serif;font-style:italic;color:var(--accent);font-size:.95em;margin-top:.1em}
+.theme-trattoria .section-note{font-style:italic;font-size:.9em;color:var(--muted);margin-top:.15em}
+.theme-trattoria .item{margin:.62em auto;max-width:34em}
+.theme-trattoria .item-head{justify-content:center;flex-wrap:wrap;column-gap:.55em;row-gap:0}
+.theme-trattoria .item-name{font-weight:600;font-size:1.12em;font-variant-caps:all-small-caps;letter-spacing:.07em}
+.theme-trattoria .item-alt{font-style:italic;font-size:.9em;color:var(--accent)}
+.theme-trattoria .leader{display:none}
+.theme-trattoria .price,.theme-trattoria .v-price{font-family:"Bodoni Moda",Didot,serif;font-weight:500;font-size:.95em;color:var(--accent2);font-variant-numeric:lining-nums}
+.theme-trattoria .item-desc{font-style:italic;color:var(--muted);font-size:.98em}
+.theme-trattoria .variants{justify-content:center}
+.theme-trattoria .diet{font-family:"Bodoni Moda",serif;font-weight:600;color:var(--accent)}
+.theme-trattoria .diet-spicy{color:var(--accent2)}
+.theme-trattoria .alg{color:var(--accent2);font-style:normal}
+.theme-trattoria .item.special{border-top:1px solid var(--accent);border-bottom:1px solid var(--accent);padding:.55em 0 .6em}
+.theme-trattoria .badge{font-family:"Bodoni Moda",serif;font-style:italic;font-size:.88em;color:var(--accent2);display:block}
+.theme-trattoria .colophon{text-align:center;font-size:.86em;color:var(--muted);border-top:1px solid #ddd6c8;padding-top:.8em}
+.theme-trattoria .colophon-row{justify-content:center;text-align:left}
+.theme-trattoria .legend{justify-content:center}
+.theme-trattoria .legend-title{font-family:"Bodoni Moda",serif;font-size:.8em;letter-spacing:.25em;text-transform:uppercase;color:var(--accent2)}
+.theme-trattoria .legend b{color:var(--accent2);font-weight:600}
+.theme-trattoria .w-nav a{font-family:"Bodoni Moda",serif;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.theme-trattoria .w-nav a:hover,.theme-trattoria .w-nav a:focus-visible{color:var(--accent2)}
+.theme-trattoria .w-lang button[aria-pressed=true]{background:var(--accent);color:#fff}
+.theme-trattoria .colophon-text{text-align:center}
+@page{size:A4;margin:0}</style>
+</head>
+<body class="mm print theme-trattoria paper-a4 cols-1">
+<div class="sheet" data-page="1"><div class="sheet-inner"><div class="flow">
+<header class="masthead">
+<div class="mark" aria-hidden="true">L</div>
+<p class="kind">Trattoria</p>
+<h1 class="venue-name">Lucciola</h1>
+<p class="tagline">Cooking from Emilia and the Marche since the night we opened</p>
+<div class="ornament" aria-hidden="true"></div>
+</header>
+<main class="sections print-sections">
+<section class="section" id="s-1">
+<header class="section-head"><h2 class="section-title">Antipasti</h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Gnocco fritto<span class="marks"><sup class="alg" title="Contains: Gluten, Milk">1·7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£9.50</span></div>
+<p class="item-desc">Fried dough pillows, mortadella, stracchino</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Burrata<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><sup class="alg" title="Contains: Gluten, Milk">1·7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£12.00</span></div>
+<p class="item-desc">Roast datterini tomatoes, basil oil, sourdough</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Olive all&#39;ascolana<span class="marks"><sup class="alg" title="Contains: Gluten, Eggs, Milk">1·3·7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£7.50</span></div>
+<p class="item-desc">Stuffed green olives, breaded and fried</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Carpaccio di manzo<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Milk">7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£13.50</span></div>
+<p class="item-desc">Rocket, Parmigiano Reggiano, lemon</p>
+</article>
+</section>
+<section class="section" id="s-2">
+<header class="section-head"><h2 class="section-title">Primi</h2><p class="section-note">Pasta rolled by hand every morning</p></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Tagliatelle al ragù<span class="marks"><sup class="alg" title="Contains: Gluten, Eggs, Milk, Celery">1·3·7·9</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£16.00</span></div>
+<p class="item-desc">Slow-cooked beef and pork ragù, as in Bologna</p>
+</article>
+<article class="item special">
+<p class="badge">Nonna&#39;s Sunday dish</p><div class="item-head"><h3 class="item-name">Tortellini in brodo<span class="marks"><sup class="alg" title="Contains: Gluten, Eggs, Milk, Celery">1·3·7·9</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£17.50</span></div>
+<p class="item-desc">Pork and prosciutto tortellini in capon broth</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Cappelletti di zucca<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><sup class="alg" title="Contains: Gluten, Eggs, Milk, Tree nuts">1·3·7·8</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£15.50</span></div>
+<p class="item-desc">Pumpkin and amaretti, sage butter, Parmigiano</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Vincisgrassi<span class="marks"><sup class="alg" title="Contains: Gluten, Eggs, Milk, Celery">1·3·7·9</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£17.00</span></div>
+<p class="item-desc">Baked lasagne from the Marche, chicken livers, béchamel</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Spaghetti alle vongole<span class="marks"><span class="diet diet-spicy" title="Spicy" role="img" aria-label="Spicy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.2c.5-.4 1.3-.2 1.5.4.2.5 0 1-.4 1.3.9.4 1.6 1.2 1.9 2.2.5 1.7-.2 3.6-1.2 5.5-2.4 4.7-6.9 9-12.1 9.9-1.3.2-2.6-.3-3-1.3-.3-.7 0-1.4.7-1.8 3.4-1.9 5.5-4.7 7-7.7.8-1.6 1.8-3.6 3.6-4.3.6-.3 1.2-.4 1.8-.3-.2-1.3.2-3.1.2-3.9z"/></svg></span><sup class="alg" title="Contains: Gluten, Sulphites, Molluscs">1·12·14</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£19.00</span></div>
+<p class="item-desc">Palourde clams, garlic, chilli, white wine</p>
+</article>
+</section>
+</main>
+
+</div></div></div>
+<div class="sheet" data-page="2"><div class="sheet-inner"><div class="flow">
+<header class="masthead masthead-small"><p class="venue-name">Lucciola</p></header>
+<main class="sections print-sections">
+<section class="section" id="s-3">
+<header class="section-head"><h2 class="section-title">Secondi</h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Brodetto all&#39;anconetana<span class="marks"><sup class="alg" title="Contains: Gluten, Crustaceans, Fish, Celery, Molluscs">1·2·4·9·14</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£26.00</span></div>
+<p class="item-desc">Adriatic fish stew, saffron, grilled bread</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Cotoletta alla bolognese<span class="marks"><sup class="alg" title="Contains: Gluten, Eggs, Milk">1·3·7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£24.00</span></div>
+<p class="item-desc">Veal cutlet, prosciutto, Parmigiano, brown butter</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Pollo alla cacciatora<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Celery, Sulphites">9·12</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£21.00</span></div>
+<p class="item-desc">Free-range chicken, rosemary, olives, tomato</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Melanzane alla parmigiana<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Milk">7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£18.00</span></div>
+<p class="item-desc">Layered aubergine, tomato, mozzarella, basil</p>
+</article>
+</section>
+<section class="section" id="s-4">
+<header class="section-head"><h2 class="section-title">Contorni</h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Patate al forno<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£5.50</span></div>
+<p class="item-desc">Rosemary roast potatoes</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Cicoria ripassata<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><span class="diet diet-spicy" title="Spicy" role="img" aria-label="Spicy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.2c.5-.4 1.3-.2 1.5.4.2.5 0 1-.4 1.3.9.4 1.6 1.2 1.9 2.2.5 1.7-.2 3.6-1.2 5.5-2.4 4.7-6.9 9-12.1 9.9-1.3.2-2.6-.3-3-1.3-.3-.7 0-1.4.7-1.8 3.4-1.9 5.5-4.7 7-7.7.8-1.6 1.8-3.6 3.6-4.3.6-.3 1.2-.4 1.8-.3-.2-1.3.2-3.1.2-3.9z"/></svg></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£6.00</span></div>
+<p class="item-desc">Wild chicory, garlic, chilli</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Insalata verde<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Sulphites">12</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£5.00</span></div>
+<p class="item-desc">Leaves, aged balsamic, olive oil</p>
+</article>
+</section>
+<section class="section" id="s-5">
+<header class="section-head"><h2 class="section-title">Dolci</h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Tiramisù<span class="marks"><sup class="alg" title="Contains: Gluten, Eggs, Milk">1·3·7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£8.00</span></div>
+<p class="item-desc">Made at noon, served until it is gone</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Zuppa inglese<span class="marks"><sup class="alg" title="Contains: Gluten, Eggs, Milk, Sulphites">1·3·7·12</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£8.50</span></div>
+<p class="item-desc">Alchermes sponge, custard, chocolate</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Affogato<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><sup class="alg" title="Contains: Eggs, Milk">3·7</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£6.00</span></div>
+<p class="item-desc">Fior di latte gelato, a shot of espresso</p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Vin santo e cantucci<span class="marks"><sup class="alg" title="Contains: Gluten, Eggs, Tree nuts, Sulphites">1·3·8·12</sup></span></h3><span class="leader" aria-hidden="true"></span><span class="price">£9.50</span></div>
+<p class="item-desc">A glass of vin santo, almond biscuits to dip</p>
+</article>
+</section>
+</main>
+<footer class="colophon"><div class="colophon-row"><div class="colophon-text"><ul class="legend legend-allergens"><li class="legend-title">Allergens</li><li><b>1</b> Gluten</li><li><b>2</b> Crustaceans</li><li><b>3</b> Eggs</li><li><b>4</b> Fish</li><li><b>7</b> Milk</li><li><b>8</b> Tree nuts</li><li><b>9</b> Celery</li><li><b>12</b> Sulphites</li><li><b>14</b> Molluscs</li></ul>
+<ul class="legend legend-dietary"><li class="legend-title">Dietary</li><li><span class="diet diet-vegan">VG</span> Vegan</li><li><span class="diet diet-vegetarian">V</span> Vegetarian</li><li><span class="diet diet-gluten-free">GF</span> Gluten-free</li><li><span class="diet diet-spicy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.2c.5-.4 1.3-.2 1.5.4.2.5 0 1-.4 1.3.9.4 1.6 1.2 1.9 2.2.5 1.7-.2 3.6-1.2 5.5-2.4 4.7-6.9 9-12.1 9.9-1.3.2-2.6-.3-3-1.3-.3-.7 0-1.4.7-1.8 3.4-1.9 5.5-4.7 7-7.7.8-1.6 1.8-3.6 3.6-4.3.6-.3 1.2-.4 1.8-.3-.2-1.3.2-3.1.2-3.9z"/></svg></span> Spicy</li></ul>
+<div class="footnotes"><p>A discretionary service charge of 12.5% is added to your bill.</p><p>Please tell us about any allergy before you order.</p></div>
+<p class="info">41 Amwell Lane, London EC1 · 020 0000 0000 · Lunch Wed–Sun · Dinner every day</p></div></div></footer>
+</div></div></div>
+<script>(function(){
+var root=document.documentElement;
+function fits(){var s=document.querySelectorAll('.sheet-inner'),ok=true;for(var i=0;i<s.length;i++){var f=s[i].firstElementChild;f.style.minHeight='0';
+var h=Math.max(f.scrollHeight,f.offsetHeight);if(h>s[i].clientHeight||s[i].scrollWidth>s[i].clientWidth+1)ok=false;f.style.minHeight='';}return ok;}
+function set(v){root.style.setProperty('--scale',v.toFixed(3));}
+function fit(){var lo=0.45,hi=1.2;set(hi);if(fits()){done(hi);return;}set(lo);if(!fits()){done(lo);return;}
+for(var i=0;i<16;i++){var mid=(lo+hi)/2;set(mid);if(fits())lo=mid;else hi=mid;}set(lo);done(lo);}
+function done(v){root.dataset.scale=v.toFixed(3);root.dataset.fit=fits()?'ok':'overflow';}
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(fit);
+})();</script>
+</body>
+</html>

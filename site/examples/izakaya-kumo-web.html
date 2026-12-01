@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-langs='[&quot;en&quot;,&quot;pt&quot;]'>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="menu-md">
+<title>Izakaya Kumo · Menu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700;800&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;padding:0}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}
+ul{list-style:none}
+body{background:var(--paper);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;text-rendering:optimizeLegibility;font-kerning:normal;-webkit-font-smoothing:antialiased}
+.mark{display:none}
+.venue-name{font-size:var(--name-size,3.5em);overflow-wrap:break-word;text-wrap:balance}
+.tagline,.section-title,.item-desc{text-wrap:pretty}
+.item-head{display:flex;align-items:baseline;gap:.5em}
+.item-name{flex:0 1 auto;font-size:1em}
+.leader{flex:1 1 1em;min-width:1em;height:0}
+.price{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums lining-nums}
+.marks{white-space:nowrap}
+.diet{display:inline-block;font-size:.6em;line-height:1.35;letter-spacing:.04em;margin-left:.4em;vertical-align:.2em;font-style:normal}
+abbr.diet{text-decoration:none;cursor:help}
+.diet-spicy svg{width:1.5em;height:1.5em;vertical-align:-.35em}
+.alg{font-size:.62em;margin-left:.3em;vertical-align:.45em;line-height:0;letter-spacing:.02em;font-style:normal}
+.variants{display:flex;flex-wrap:wrap;gap:.1em 1.1em;margin-top:.15em}
+.variant{white-space:nowrap}
+.v-price{margin-left:.35em;font-variant-numeric:tabular-nums lining-nums}
+.badge{font-style:normal}
+.legend{display:flex;flex-wrap:wrap;gap:.1em .9em;margin:.2em 0 .45em}
+.legend li{white-space:nowrap}
+.legend-title{margin-right:.2em}
+.footnotes p+p{margin-top:.2em}
+.info{margin-top:.45em}
+.colophon-row{display:flex;gap:1.4em;align-items:flex-end}
+.colophon-text{flex:1 1 auto;min-width:0}
+.qr{flex:none;width:21mm;text-align:center;font-size:.72em;line-height:1.2}
+.qr-tile{background:#fff;padding:1mm;display:block}
+.qr-svg{display:block;width:100%;height:auto}
+.qr figcaption{margin-top:.35em}
+
+body.print{background:#6f6d68}
+.paper-a4{--pw:210mm;--ph:297mm}
+.paper-letter{--pw:215.9mm;--ph:279.4mm}
+.sheet{position:relative;width:var(--pw);height:var(--ph);margin:10mm auto;overflow:hidden;background-color:var(--paper);box-shadow:0 8px 34px rgba(0,0,0,.4)}
+.sheet-inner{position:absolute;inset:var(--margin,15mm);overflow:hidden}
+.flow{min-height:100%;display:flex;flex-direction:column;font-size:calc(var(--base,10pt) * var(--scale,1))}
+.flow>.sections{flex:1 0 auto}
+.cols-2 .print-sections{column-count:2;column-gap:var(--col-gap,9mm)}
+.cols-1 .print-sections{display:flex;flex-direction:column;justify-content:center}
+.print .section-head{break-inside:avoid;break-after:avoid}
+.print .item{break-inside:avoid}
+.print .colophon{margin-top:1em;break-inside:avoid}
+.masthead-small{margin-bottom:1em}
+.masthead-small .venue-name{font-size:calc(var(--name-size,3.5em) * .45)}
+@media print{
+  body.print{background:none}
+  .sheet{margin:0;box-shadow:none;break-after:page}
+  .sheet:last-of-type{break-after:auto}
+}
+
+body.web{font-size:16px;min-height:100vh}
+.web .w-wrap{max-width:640px;margin:0 auto;padding:28px 20px 64px;font-size:17px}
+.web .masthead{margin-bottom:1.2em}
+.web .venue-name{font-size:min(calc(var(--name-size,3.5em) * .72),13vw)}
+.web .w-bar{position:sticky;top:0;z-index:5;display:flex;gap:.6rem;align-items:center;padding:.55rem 0;margin:0 0 .5rem;background:var(--paper);border-bottom:1px solid var(--rule)}
+.web .w-nav{display:flex;gap:.15rem;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;-webkit-mask:linear-gradient(90deg,#000 88%,transparent);mask:linear-gradient(90deg,#000 88%,transparent)}
+.web .w-nav::-webkit-scrollbar{display:none}
+.web .w-nav a{white-space:nowrap;padding:.45em .7em;text-decoration:none;color:inherit;border-radius:2em}
+.web .w-lang{display:flex;gap:.25rem;flex:none}
+.web .w-lang button{font:600 .72rem/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:.5em .6em;border:1px solid var(--rule);border-radius:2em;background:transparent;color:inherit;cursor:pointer}
+.web .section{padding-top:1.6em;scroll-margin-top:3.6rem}
+.web .item{margin:.3em 0;padding-top:.45em;padding-bottom:.45em}
+.web .alg-line{font-size:.78em;opacity:.8;margin-top:.2em}
+.web .colophon{margin-top:2.2em;padding-top:1em}
+.web a{color:inherit}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+.theme-izakaya{--paper:#f4f0e6;--ink:#1b1a18;--muted:#5e584f;--accent:#c23b22;--accent2:#22304d;--rule:#1b1a18;--base:10pt;--margin:15mm;--col-gap:10mm;--name-size:3.4em}
+.theme-izakaya .sheet,body.web.theme-izakaya{background-color:#f4f0e6;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .09' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .28 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E")}
+.theme-izakaya .flow,.theme-izakaya .w-wrap{font-family:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;line-height:1.35}
+.theme-izakaya .masthead{display:grid;grid-template-columns:auto 1fr;column-gap:1em;align-items:center;border-bottom:3px solid var(--ink);padding-bottom:.85em;margin-bottom:1.25em}
+.theme-izakaya .mark{display:grid;place-items:center;grid-row:1/span 3;width:2.1em;height:2.1em;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:1.75em;line-height:1;color:#f8efe4;background:var(--accent);border-radius:.18em;box-shadow:inset 0 0 0 .09em #f4f0e6,inset 0 0 0 .14em var(--accent);transform:rotate(-4deg)}
+.theme-izakaya .kind{font-weight:500;font-size:.78em;letter-spacing:.32em;text-transform:uppercase;color:var(--accent)}
+.theme-izakaya .venue-name{font-family:"Shippori Mincho B1","Hiragino Mincho ProN",serif;font-weight:800;line-height:1.02;letter-spacing:.01em}
+.theme-izakaya .tagline{font-size:.92em;color:var(--muted);margin-top:.2em}
+.theme-izakaya .ornament{display:none}
+.theme-izakaya .section{margin-bottom:1.15em}
+.theme-izakaya .section-head{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.6em;margin-bottom:.3em}
+.theme-izakaya .section-title{font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:1.38em;line-height:1.2}
+.theme-izakaya .section-title::before{content:"";display:inline-block;width:.5em;height:.5em;border-radius:50%;background:var(--accent);margin-right:.45em;vertical-align:.12em}
+.theme-izakaya .section-alt{font-size:.8em;letter-spacing:.08em;color:var(--muted)}
+.theme-izakaya .section-note{flex-basis:100%;font-size:.8em;color:var(--muted)}
+.theme-izakaya .item{padding:.4em 0;border-bottom:1px dashed rgba(27,26,24,.28)}
+.theme-izakaya .item:last-child{border-bottom:0}
+.theme-izakaya .item-name{font-weight:700;font-size:1em}
+.theme-izakaya .item-alt{font-size:.84em;color:var(--muted)}
+.theme-izakaya .leader{border-bottom:1px dotted rgba(27,26,24,.45);transform:translateY(-.3em)}
+.theme-izakaya .price,.theme-izakaya .v-price{font-family:"Shippori Mincho B1",serif;font-weight:700;font-size:1.05em}
+.theme-izakaya .item-desc{font-size:.84em;color:var(--muted)}
+.theme-izakaya .variants{font-size:.86em}
+.theme-izakaya .diet{font-weight:700;color:#3f6b3a;border:1px solid currentColor;border-radius:.2em;padding:0 .3em}
+.theme-izakaya .diet-spicy{color:var(--accent);border:0}
+.theme-izakaya .alg{color:var(--accent);font-weight:500}
+.theme-izakaya .item.special{background:var(--accent2);color:#f4f0e6;padding:.55em .7em;border:0;margin:.35em 0}
+.theme-izakaya .item.special .item-desc,.theme-izakaya .item.special .item-alt{color:rgba(244,240,230,.78)}
+.theme-izakaya .item.special .leader{border-color:rgba(244,240,230,.4)}
+.theme-izakaya .item.special .alg{color:#ffb4a3}
+.theme-izakaya .item.special .diet{color:#cfe8c4}
+.theme-izakaya .badge{display:inline-block;background:var(--accent);color:#fff;font-size:.66em;font-weight:700;letter-spacing:.18em;text-transform:uppercase;padding:.15em .55em;margin-bottom:.3em}
+.theme-izakaya .cols-2 .sections,.theme-izakaya.cols-2 .sections{column-rule:1px solid rgba(27,26,24,.18)}
+.theme-izakaya .colophon{border-top:3px solid var(--ink);padding-top:.6em;font-size:.8em;color:var(--muted)}
+.theme-izakaya .legend-title{font-weight:700;color:var(--ink);letter-spacing:.1em}
+.theme-izakaya .legend b{color:var(--accent)}
+.theme-izakaya .w-nav a{font-weight:700;font-size:.85rem}
+.theme-izakaya .w-nav a:hover,.theme-izakaya .w-nav a:focus-visible{color:var(--accent)}
+.theme-izakaya .w-lang button[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+html[data-lang="en"] [data-l]:not([data-l="en"]),html[data-lang="pt"] [data-l]:not([data-l="pt"]){display:none}</style>
+</head>
+<body class="mm web theme-izakaya">
+<div class="w-wrap">
+<header class="masthead">
+<div class="mark" aria-hidden="true">雲</div>
+<p class="kind"><span data-l="en">Japanese tavern</span><span data-l="pt">Taberna japonesa</span></p>
+<h1 class="venue-name">Izakaya Kumo</h1>
+<p class="tagline"><span data-l="en">Charcoal skewers, small plates and sake</span><span data-l="pt">Espetadas no carvão, pratinhos e saqué</span></p>
+<div class="ornament" aria-hidden="true"></div>
+</header>
+<div class="w-bar"><nav class="w-nav" aria-label="Menu"><a href="#s-1"><span data-l="en">To start</span><span data-l="pt">Para começar</span></a><a href="#s-2"><span data-l="en">Kushiyaki</span><span data-l="pt">Kushiyaki</span></a><a href="#s-3"><span data-l="en">Fried</span><span data-l="pt">Fritos</span></a><a href="#s-4"><span data-l="en">Rice &amp; noodles</span><span data-l="pt">Arroz e massas</span></a><a href="#s-5"><span data-l="en">Sake &amp; drinks</span><span data-l="pt">Saqué e bebidas</span></a><a href="#s-6"><span data-l="en">Sweet</span><span data-l="pt">Doces</span></a></nav><div class="w-lang" role="group" aria-label="Language"><button type="button" data-set="en" aria-pressed="true">en</button><button type="button" data-set="pt" aria-pressed="false">pt</button></div></div>
+<main class="sections">
+<section class="section" id="s-1">
+<header class="section-head"><h2 class="section-title"><span data-l="en">To start</span><span data-l="pt">Para começar</span></h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Edamame<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">4,50 €</span></div>
+<p class="item-desc"><span data-l="en">Sea salt or yuzu-chilli</span><span data-l="pt">Flor de sal ou yuzu e malagueta</span></p><p class="alg-line"><span data-l="en">Contains: soy</span><span data-l="pt">Contém: soja</span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Sunomono<span class="marks"><abbr class="diet diet-vegan" title="Vegan">VG</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">5,00 €</span></div>
+<p class="item-desc"><span data-l="en">Cucumber and wakame in sweet vinegar</span><span data-l="pt">Pepino e wakame em vinagre doce</span></p><p class="alg-line"><span data-l="en">Contains: sesame</span><span data-l="pt">Contém: sésamo</span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name"><span data-l="en">Tuna tataki</span><span data-l="pt">Tataki de atum</span><span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">13,50 €</span></div>
+<p class="item-desc"><span data-l="en">Seared Azores tuna, ponzu, crispy garlic</span><span data-l="pt">Atum dos Açores selado, ponzu, alho crocante</span></p><p class="alg-line"><span data-l="en">Contains: gluten, fish, soy</span><span data-l="pt">Contém: glúten, peixe, soja</span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Agedashi tofu<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">7,00 €</span></div>
+<p class="item-desc"><span data-l="en">Fried tofu in warm dashi, grated daikon</span><span data-l="pt">Tofu frito em dashi quente, daikon ralado</span></p><p class="alg-line"><span data-l="en">Contains: gluten, fish, soy</span><span data-l="pt">Contém: glúten, peixe, soja</span></p>
+</article>
+</section>
+<section class="section" id="s-2">
+<header class="section-head"><h2 class="section-title"><span data-l="en">Kushiyaki</span><span data-l="pt">Kushiyaki</span></h2><p class="section-note"><span data-l="en">Grilled over binchotan charcoal, two skewers</span><span data-l="pt">Grelhado em carvão binchotan, duas espetadas</span></p></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Negima<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">6,00 €</span></div>
+<p class="item-desc"><span data-l="en">Chicken thigh and leek, tare</span><span data-l="pt">Coxa de frango e alho-francês, tare</span></p><p class="alg-line"><span data-l="en">Contains: gluten, soy</span><span data-l="pt">Contém: glúten, soja</span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Tsukune<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">6,50 €</span></div>
+<p class="item-desc"><span data-l="en">Chicken meatball, egg yolk to dip</span><span data-l="pt">Almôndega de frango, gema para molhar</span></p><p class="alg-line"><span data-l="en">Contains: gluten, eggs, soy</span><span data-l="pt">Contém: glúten, ovos, soja</span></p>
+</article>
+<article class="item special">
+<p class="badge"><span data-l="en">From Portugal</span><span data-l="pt">Produto nacional</span></p><div class="item-head"><h3 class="item-name"><span data-l="en">Black pork belly</span><span data-l="pt">Entremeada de porco preto</span><span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr><span class="diet diet-spicy" title="Spicy" role="img" aria-label="Spicy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.2c.5-.4 1.3-.2 1.5.4.2.5 0 1-.4 1.3.9.4 1.6 1.2 1.9 2.2.5 1.7-.2 3.6-1.2 5.5-2.4 4.7-6.9 9-12.1 9.9-1.3.2-2.6-.3-3-1.3-.3-.7 0-1.4.7-1.8 3.4-1.9 5.5-4.7 7-7.7.8-1.6 1.8-3.6 3.6-4.3.6-.3 1.2-.4 1.8-.3-.2-1.3.2-3.1.2-3.9z"/></svg></span></span></h3><span class="leader" aria-hidden="true"></span><span class="price">7,00 €</span></div>
+<p class="item-desc"><span data-l="en">Alentejo pork, shichimi, lemon</span><span data-l="pt">Porco alentejano, shichimi, limão</span></p><p class="alg-line"><span data-l="en">Contains: sesame</span><span data-l="pt">Contém: sésamo</span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Shiitake<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">5,00 €</span></div>
+<p class="item-desc"><span data-l="en">Miso butter, chives</span><span data-l="pt">Manteiga de miso, cebolinho</span></p><p class="alg-line"><span data-l="en">Contains: soy, milk</span><span data-l="pt">Contém: soja, leite</span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name"><span data-l="en">Prawns</span><span data-l="pt">Camarão</span><span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">8,50 €</span></div>
+<p class="item-desc"><span data-l="en">Salt, sansho pepper</span><span data-l="pt">Sal, pimenta sansho</span></p><p class="alg-line"><span data-l="en">Contains: crustaceans</span><span data-l="pt">Contém: crustáceos</span></p>
+</article>
+</section>
+<section class="section" id="s-3">
+<header class="section-head"><h2 class="section-title"><span data-l="en">Fried</span><span data-l="pt">Fritos</span></h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Karaage<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9,00 €</span></div>
+<p class="item-desc"><span data-l="en">Ginger and soy fried chicken, kewpie mayo</span><span data-l="pt">Frango frito com gengibre e soja, maionese kewpie</span></p><p class="alg-line"><span data-l="en">Contains: gluten, eggs, soy, mustard</span><span data-l="pt">Contém: glúten, ovos, soja, mostarda</span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name"><span data-l="en">Vegetable tempura</span><span data-l="pt">Tempura de legumes</span><span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">8,50 €</span></div>
+<p class="item-desc"><span data-l="en">Seasonal vegetables, tentsuyu</span><span data-l="pt">Legumes da época, tentsuyu</span></p><p class="alg-line"><span data-l="en">Contains: gluten, fish, soy</span><span data-l="pt">Contém: glúten, peixe, soja</span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name"><span data-l="en">Squid karaage</span><span data-l="pt">Lulas karaage</span><span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">10,00 €</span></div>
+<p class="item-desc"><span data-l="en">Lemon, sea salt</span><span data-l="pt">Limão, flor de sal</span></p><p class="alg-line"><span data-l="en">Contains: gluten, molluscs</span><span data-l="pt">Contém: glúten, moluscos</span></p>
+</article>
+</section>
+<section class="section" id="s-4">
+<header class="section-head"><h2 class="section-title"><span data-l="en">Rice &amp; noodles</span><span data-l="pt">Arroz e massas</span></h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Onigiri<span class="marks"><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">4,00 €</span></div>
+<p class="item-desc"><span data-l="en">Salmon or umeboshi plum, nori</span><span data-l="pt">Salmão ou ameixa umeboshi, nori</span></p><p class="alg-line"><span data-l="en">Contains: fish</span><span data-l="pt">Contém: peixe</span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Yaki udon<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">12,00 €</span></div>
+<p class="item-desc"><span data-l="en">Stir-fried udon, cabbage, pork, katsuobushi</span><span data-l="pt">Udon salteado, couve, porco, katsuobushi</span></p><p class="alg-line"><span data-l="en">Contains: gluten, fish, soy</span><span data-l="pt">Contém: glúten, peixe, soja</span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Ochazuke<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9,00 €</span></div>
+<p class="item-desc"><span data-l="en">Rice in green tea broth, salmon, wasabi</span><span data-l="pt">Arroz em caldo de chá verde, salmão, wasabi</span></p><p class="alg-line"><span data-l="en">Contains: fish, sesame</span><span data-l="pt">Contém: peixe, sésamo</span></p>
+</article>
+</section>
+<section class="section" id="s-5">
+<header class="section-head"><h2 class="section-title"><span data-l="en">Sake &amp; drinks</span><span data-l="pt">Saqué e bebidas</span></h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Junmai, Hakkaisan<span class="marks"></span></h3></div>
+<p class="item-desc"><span data-l="en">Dry and clean, served warm or cold</span><span data-l="pt">Seco e limpo, quente ou frio</span></p><p class="variants"><span class="variant"><span class="v-label"><span data-l="en">Glass</span><span data-l="pt">Copo</span></span><span class="v-price">7,00 €</span></span><span class="variant"><span class="v-label">Tokkuri</span><span class="v-price">18,00 €</span></span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Highball<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">9,00 €</span></div>
+<p class="item-desc"><span data-l="en">Japanese whisky, soda, lemon peel</span><span data-l="pt">Whisky japonês, soda, casca de limão</span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Umeshu<span class="marks"></span></h3><span class="leader" aria-hidden="true"></span><span class="price">6,50 €</span></div>
+<p class="item-desc"><span data-l="en">Plum liqueur on the rocks</span><span data-l="pt">Licor de ameixa com gelo</span></p><p class="alg-line"><span data-l="en">Contains: sulphites</span><span data-l="pt">Contém: sulfitos</span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name"><span data-l="en">Draft beer</span><span data-l="pt">Imperial</span><span class="marks"></span></h3></div>
+<p class="variants"><span class="variant"><span class="v-label">30 cl</span><span class="v-price">3,50 €</span></span><span class="variant"><span class="v-label">50 cl</span><span class="v-price">5,00 €</span></span></p><p class="alg-line"><span data-l="en">Contains: gluten</span><span data-l="pt">Contém: glúten</span></p>
+</article>
+</section>
+<section class="section" id="s-6">
+<header class="section-head"><h2 class="section-title"><span data-l="en">Sweet</span><span data-l="pt">Doces</span></h2></header>
+<article class="item">
+<div class="item-head"><h3 class="item-name"><span data-l="en">Matcha pudding</span><span data-l="pt">Pudim de matcha</span><span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr><abbr class="diet diet-gluten-free" title="Gluten-free">GF</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">5,50 €</span></div>
+<p class="item-desc"><span data-l="en">Kuromitsu syrup</span><span data-l="pt">Calda kuromitsu</span></p><p class="alg-line"><span data-l="en">Contains: eggs, milk</span><span data-l="pt">Contém: ovos, leite</span></p>
+</article>
+<article class="item">
+<div class="item-head"><h3 class="item-name">Mochi<span class="marks"><abbr class="diet diet-vegetarian" title="Vegetarian">V</abbr></span></h3><span class="leader" aria-hidden="true"></span><span class="price">5,00 €</span></div>
+<p class="item-desc"><span data-l="en">Two pieces: yuzu and black sesame</span><span data-l="pt">Duas peças: yuzu e sésamo preto</span></p><p class="alg-line"><span data-l="en">Contains: milk, sesame</span><span data-l="pt">Contém: leite, sésamo</span></p>
+</article>
+</section>
+</main>
+<footer class="colophon"><div class="colophon-row"><div class="colophon-text"><ul class="legend legend-dietary"><li class="legend-title"><span data-l="en">Dietary</span><span data-l="pt">Dieta</span></li><li><span class="diet diet-vegan">VG</span> <span data-l="en">Vegan</span><span data-l="pt">Vegano</span></li><li><span class="diet diet-vegetarian">V</span> <span data-l="en">Vegetarian</span><span data-l="pt">Vegetariano</span></li><li><span class="diet diet-gluten-free">GF</span> <span data-l="en">Gluten-free</span><span data-l="pt">Sem glúten</span></li><li><span class="diet diet-spicy"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.6 2.2c.5-.4 1.3-.2 1.5.4.2.5 0 1-.4 1.3.9.4 1.6 1.2 1.9 2.2.5 1.7-.2 3.6-1.2 5.5-2.4 4.7-6.9 9-12.1 9.9-1.3.2-2.6-.3-3-1.3-.3-.7 0-1.4.7-1.8 3.4-1.9 5.5-4.7 7-7.7.8-1.6 1.8-3.6 3.6-4.3.6-.3 1.2-.4 1.8-.3-.2-1.3.2-3.1.2-3.9z"/></svg></span> <span data-l="en">Spicy</span><span data-l="pt">Picante</span></li></ul>
+<div class="footnotes"><p><span data-l="en">VAT included at the legal rate. No service charge.</span><span data-l="pt">IVA incluído à taxa legal. Não cobramos serviço.</span></p><p><span data-l="en">Ask our team about allergens. We cannot rule out traces.</span><span data-l="pt">Pergunte à nossa equipa sobre alergénios. Não podemos excluir vestígios.</span></p></div>
+<p class="info">Rua do Almada 300, Porto · +351 220 000 000 · <span data-l="en">Tue–Sun, 19:00–00:00</span><span data-l="pt">Ter–Dom, 19h00–00h00</span></p></div></div></footer>
+</div>
+<script>(function(){
+var root=document.documentElement,langs=JSON.parse(root.dataset.langs||'[]');
+function pick(l){if(langs.indexOf(l)<0)return;root.dataset.lang=l;root.lang=l;
+document.querySelectorAll('.w-lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l?'true':'false');});
+try{localStorage.setItem('menu-md-lang',l);}catch(e){}}
+var q=new URLSearchParams(location.search).get('lang'),saved=null;try{saved=localStorage.getItem('menu-md-lang');}catch(e){}
+pick(q||saved||root.dataset.lang);
+document.querySelectorAll('.w-lang button').forEach(function(b){b.addEventListener('click',function(){pick(b.dataset.set);});});
+})();</script>
+</body>
+</html>
