@@ -23,7 +23,28 @@ jobs:
       - run: npm ci
       - run: npm test
       - name: Validate every example
-        run: for f in examples/*.json; do node bin/menu-md.mjs validate "$f"; done
+        run: for f in examples/*.json; do node cli/menu-md.mjs validate "$f"; done
+
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Plugin manifests are valid and versions match
+        run: npm run check:manifests
+      - name: Every local link and asset on the site exists
+        run: npm run check:site
+      - name: The npm package holds only what users need
+        run: |
+          npm pack --dry-run --json > pack.json
+          node -e '
+            const files = require("./pack.json")[0].files.map((f) => f.path);
+            const bad = files.filter((f) => /^(site|test|scripts|\.cache|\.github)\//.test(f));
+            if (bad.length) { console.error("unexpected files:", bad); process.exit(1); }
+            console.log(files.length + " files in the package");
+          '
 
   print-fit:
     runs-on: ubuntu-latest

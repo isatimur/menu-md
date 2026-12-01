@@ -16,7 +16,7 @@ Turn the user's notes into a menu JSON file, let them pick a look from three rea
 **The CLI.** In this file, `menu-md` means:
 
 ```bash
-node "${CLAUDE_SKILL_DIR}/bin/menu-md.mjs"
+node "${CLAUDE_SKILL_DIR}/cli/menu-md.mjs"
 ```
 
 `${CLAUDE_SKILL_DIR}` is the folder that holds this SKILL.md. In agents that do not fill it in, use that folder's path. The CLI needs Node 20 or newer and has no dependencies. Run `menu-md help` for every flag.

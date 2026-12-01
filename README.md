@@ -1,12 +1,17 @@
 # menu-md
 
-Turn rough notes about your restaurant, café or bar into a menu you can print and a menu for phones.
+[![CI](https://github.com/isatimur/menu-md/actions/workflows/ci.yml/badge.svg)](https://github.com/isatimur/menu-md/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/isatimur/menu-md)](https://github.com/isatimur/menu-md/releases)
+[![Website](https://img.shields.io/badge/site-isatimur.github.io%2Fmenu--md-e2462f)](https://isatimur.github.io/menu-md/)
 
 <p align="center">
   <img src="site/shots/bistrot-lune-basse-print.jpg" alt="A blackboard bistro menu made with menu-md" width="32%">
   <img src="site/shots/izakaya-kumo-print.jpg" alt="A bilingual izakaya menu made with menu-md" width="32%">
   <img src="site/shots/the-brass-heron-print.jpg" alt="An art-deco cocktail list made with menu-md" width="32%">
 </p>
+
+Turn rough notes about your restaurant, café or bar into a menu you can print and a menu for phones.
 
 Website: <https://isatimur.github.io/menu-md/>
 
@@ -63,27 +68,29 @@ All five show the same menu. See [references/themes.md](references/themes.md) fo
 ## Use the CLI yourself
 
 ```bash
-node bin/menu-md.mjs validate examples/izakaya-kumo.json
-node bin/menu-md.mjs preview  examples/izakaya-kumo.json --themes izakaya,roast,deco
-node bin/menu-md.mjs render   examples/izakaya-kumo.json --format print --lang en,pt --out menu.html
-node bin/menu-md.mjs render   examples/izakaya-kumo.json --format web --out menu-web.html
+node cli/menu-md.mjs validate examples/izakaya-kumo.json
+node cli/menu-md.mjs preview  examples/izakaya-kumo.json --themes izakaya,roast,deco
+node cli/menu-md.mjs render   examples/izakaya-kumo.json --format print --lang en,pt --out menu.html
+node cli/menu-md.mjs render   examples/izakaya-kumo.json --format web --out menu-web.html
 ```
 
 The menu format is in [references/schema.md](references/schema.md) and [schema/menu.schema.json](schema/menu.schema.json). The five files in [examples/](examples/) are made-up places.
 
-If Playwright is installed, `node bin/menu-md.mjs pdf <menu.json>` writes a PDF directly. It is optional.
+If Playwright is installed, `node cli/menu-md.mjs pdf <menu.json>` writes a PDF directly. It is optional.
 
 ## Develop
 
 ```bash
-npm install        # dev only: jsQR, to test that QR codes decode
-npm test           # node --test
-npm run build:site # renders examples and screenshots into site/ (needs Playwright)
+npm install         # dev only: jsQR, to test that QR codes decode
+npm test            # node --test
+npm run build:site  # renders examples and screenshots into site/ (needs Playwright)
 npm run check:print # every example x theme x paper must fit its page (needs Playwright)
 ```
 
-Sister project: [presentation-md](https://github.com/isatimur/presentation-md), the same idea for slide decks.
+See [CONTRIBUTING.md](CONTRIBUTING.md) to add a theme or rebuild the site, and [CHANGELOG.md](CHANGELOG.md) for what changed.
+
+More agent skills: [presentation-md](https://github.com/isatimur/presentation-md) for slide decks, [invoice-md](https://github.com/isatimur/invoice-md) for invoices, [certificate-md](https://github.com/isatimur/certificate-md) for certificates.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). To report a security problem, see [SECURITY.md](SECURITY.md).

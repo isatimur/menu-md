@@ -6,7 +6,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { root, tiny } from './helpers.mjs';
 
-const cli = path.join(root, 'bin', 'menu-md.mjs');
+const cli = path.join(root, 'cli', 'menu-md.mjs');
 const run = (...args) => spawnSync(process.execPath, [cli, ...args], { encoding: 'utf8', cwd: root });
 const tmp = mkdtempSync(path.join(tmpdir(), 'menu-md-'));
 

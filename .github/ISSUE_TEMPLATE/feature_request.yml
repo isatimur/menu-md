@@ -1,0 +1,20 @@
+name: Feature request
+description: A new theme, a menu feature, or a change to the skill.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need
+      description: Describe the menu or the venue. What can you not do today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How could menu-md do it? For a theme, a photo or link of a real menu in that style helps.
+  - type: textarea
+    id: other
+    attributes:
+      label: Anything else

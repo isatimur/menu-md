@@ -10,6 +10,9 @@
     "type": "git",
     "url": "git+https://github.com/isatimur/menu-md.git"
   },
+  "bugs": {
+    "url": "https://github.com/isatimur/menu-md/issues"
+  },
   "keywords": [
     "menu",
     "restaurant",
@@ -21,13 +24,13 @@
     "claude-code"
   ],
   "bin": {
-    "menu-md": "bin/menu-md.mjs"
+    "menu-md": "cli/menu-md.mjs"
   },
   "exports": {
     ".": "./lib/index.mjs"
   },
   "files": [
-    "bin",
+    "cli",
     "lib",
     "schema",
     "SKILL.md",
@@ -40,7 +43,9 @@
   "scripts": {
     "test": "node --test",
     "build:site": "node scripts/build-site.mjs",
-    "check:print": "node scripts/check-print.mjs"
+    "check:print": "node scripts/check-print.mjs",
+    "check:manifests": "node scripts/check-manifests.mjs",
+    "check:site": "node scripts/check-site.mjs"
   },
   "devDependencies": {
     "jsqr": "^1.4.0"
